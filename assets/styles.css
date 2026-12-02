@@ -1372,15 +1372,53 @@ body {
   display: flex;
   gap: 8px;
   margin-top: 14px;
+  flex-wrap: wrap;
 }
 .quick-log-form input {
-  flex: 1;
+  flex: 1 1 200px;
   padding: 8px 12px;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   background: var(--bg);
   color: var(--ink);
   font-size: 0.86rem;
+}
+.quick-log-form .quick-log-author {
+  flex: 0 1 140px;
+  min-width: 110px;
+}
+.log-share-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border);
+}
+.log-share-btns,
+.modal-share-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.modal-footer-wrap {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+.btn-whatsapp {
+  border-color: #25a25a;
+  color: #1c8549;
+}
+.btn-whatsapp:hover {
+  background: rgba(37, 162, 90, 0.1);
+}
+[data-theme="dark"] .btn-whatsapp {
+  border-color: #38c172;
+  color: #5ee092;
 }
 
 /* ---------- Cook Mode Overlay ---------- */

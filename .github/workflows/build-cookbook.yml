@@ -1,0 +1,40 @@
+name: Rebuild Nathani Family Recipes Cookbook
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "recipes/**"
+      - "images/**"
+      - "build.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compile cookbook bundle and indexes
+        run: python build.py
+
+      - name: Commit updated bundle if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/recipes.js TABLE_OF_CONTENTS.md INDEX.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto-rebuild cookbook bundle [skip ci]"
+            git push
+          else
+            echo "Cookbook bundle already up to date."
+          fi

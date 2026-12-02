@@ -233,14 +233,15 @@
   <div id="addModal" class="modal hidden no-print" role="dialog" aria-modal="true" aria-label="Draft New Recipe">
     <div class="modal-header">
       <div>
-        <h3>Draft a New Recipe</h3>
-        <p class="muted-small">Preview immediately &amp; download the clean Markdown file to save in <code>recipes/</code></p>
+        <h3>Contribute a Family Recipe</h3>
+        <p class="muted-small">Preview it here, download the <code>.md</code> file, or send it straight via WhatsApp or Email to add to Nathani Family Recipes.</p>
       </div>
       <button class="icon-btn" id="closeAddModalBtn" aria-label="Close">✕</button>
     </div>
     <form id="newRecipeForm" class="modal-body">
       <div class="form-grid-2">
         <label>Title *<input type="text" name="title" required placeholder="e.g., Kashmiri Rogan Josh" /></label>
+        <label>Your Name (Contributor)<input type="text" name="author" id="newRecipeAuthor" placeholder="e.g., Mom, Rajesh, Priya" /></label>
         <label>Subtitle<input type="text" name="subtitle" placeholder="Short evocative tagline" /></label>
         <label>Cuisine *<input type="text" name="cuisine" required placeholder="e.g., Indian, Italian, Mediterranean" value="Indian" /></label>
         <label>Sub-Cuisine / Region<input type="text" name="subcuisine" placeholder="e.g., Mughlai, Delhi Street Food" /></label>
@@ -282,8 +283,12 @@
       <label>Ingredients (one per line — format: <code>amount | unit | ingredient | note</code>)<textarea name="ingredients" rows="5" placeholder="2 | tbsp | Ghee&#10;1 | tsp | Cumin seeds | whole&#10;Salt, to taste"></textarea></label>
       <label>Method Steps (one per line — add <code>{timer: 10m}</code> for timers)<textarea name="method" rows="5" placeholder="Heat ghee and temper cumin seeds until fragrant. {timer: 1m}&#10;Simmer gently until tender. {timer: 20m}"></textarea></label>
       <label>Key Ingredients for Index (comma-separated)<input type="text" name="key_ingredients" placeholder="Cashews, Saffron, Yogurt" /></label>
-      <div class="modal-footer">
-        <button type="button" class="btn-outline" id="downloadMdBtn">Download .md File</button>
+      <div class="modal-footer modal-footer-wrap">
+        <div class="modal-share-group">
+          <button type="button" class="btn-outline btn-whatsapp" id="sendRecipeWaBtn" title="Open WhatsApp with this recipe formatted and ready to send">Send via WhatsApp</button>
+          <button type="button" class="btn-outline" id="sendRecipeEmailBtn" title="Open Email with this recipe formatted and ready to send">Send via Email</button>
+          <button type="button" class="btn-outline" id="downloadMdBtn">Download .md</button>
+        </div>
         <button type="submit" class="btn-primary">Preview in Cookbook</button>
       </div>
     </form>

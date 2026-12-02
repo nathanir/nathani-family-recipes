@@ -11,6 +11,7 @@
     shopping: "rajesh_cookbook_shopping",
     drafts: "rajesh_cookbook_drafts",
     logs: "rajesh_cookbook_logs",
+    author: "rajesh_cookbook_author",
   };
 
   // Merge compiled recipes with any in-browser preview drafts
@@ -862,6 +863,7 @@
 
     // Merge local quick-logs with Markdown tasting log
     const localLogs = loadJson(STORAGE_KEYS.logs, {})[recipe.id] || [];
+    const savedAuthor = localStorage.getItem(STORAGE_KEYS.author) || "";
     const combinedLogs = [
       ...(recipe.tasting_log || []).map((n) => ({ ...n, isLocal: false })),
       ...localLogs.map((n) => ({ ...n, isLocal: true })),
@@ -1084,16 +1086,24 @@
                   .map(
                     (n) =>
                       `<li>${n.label ? `<strong>${esc(n.label)}:</strong> ` : ""}${esc(n.text)}${
-                        n.isLocal ? ` <span class="local-note-tag no-print" title="Saved in this browser only — copy as Markdown to save permanently">browser</span>` : ""
+                        n.isLocal ? ` <span class="local-note-tag no-print" title="Saved in this browser only — send via WhatsApp/Email or copy as Markdown to add permanently">browser</span>` : ""
                       }</li>`
                   )
                   .join("")}</ul>`
               : `<p class="muted-small">No tasting notes logged yet.</p>`
           }
           <form class="quick-log-form no-print" id="quickLogForm">
+            <input type="text" id="quickLogAuthor" class="quick-log-author" placeholder="Your name" value="${esc(savedAuthor)}" aria-label="Your name" />
             <input type="text" id="quickLogInput" placeholder="Log today's tweak or tasting note…" required />
             <button type="submit" class="btn-outline">+ Log</button>
           </form>
+          <div class="log-share-bar no-print">
+            <span class="muted-small">Share notes for the family cookbook:</span>
+            <div class="log-share-btns">
+              <button type="button" class="btn-outline btn-sm btn-whatsapp" id="shareLogWaBtn" title="Send your tasting note via WhatsApp">Send via WhatsApp</button>
+              <button type="button" class="btn-outline btn-sm" id="shareLogEmailBtn" title="Send your tasting note via Email">Send via Email</button>
+            </div>
+          </div>
         </div>
       </div>
     `;
@@ -1206,17 +1216,65 @@
       });
     }
 
+    function buildLogSharePayload() {
+      const pendingText = (document.getElementById("quickLogInput")?.value || "").trim();
+      const author = (document.getElementById("quickLogAuthor")?.value || "").trim();
+      const today = new Date().toISOString().slice(0, 10);
+      const notesToShare = localLogs.length ? [...localLogs] : [...combinedLogs];
+      if (pendingText) {
+        const lbl = author ? `${today} · ${author}` : today;
+        notesToShare.push({ label: lbl, text: pendingText });
+      }
+      if (!notesToShare.length) return null;
+      const lines = [
+        `Kitchen Note for: ${recipe.title}`,
+        `File: ${recipe.file || `recipes/${recipe.id}.md`}`,
+        "",
+        ...notesToShare.map((n) => (n.label ? `- **${n.label}:** ${n.text}` : `- ${n.text}`)),
+      ];
+      return lines.join("\n");
+    }
+
+    const shareLogWaBtn = document.getElementById("shareLogWaBtn");
+    if (shareLogWaBtn) {
+      shareLogWaBtn.addEventListener("click", () => {
+        const msg = buildLogSharePayload();
+        if (!msg) {
+          showToast("Type or log a note first before sharing.");
+          return;
+        }
+        window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+      });
+    }
+
+    const shareLogEmailBtn = document.getElementById("shareLogEmailBtn");
+    if (shareLogEmailBtn) {
+      shareLogEmailBtn.addEventListener("click", () => {
+        const msg = buildLogSharePayload();
+        if (!msg) {
+          showToast("Type or log a note first before sharing.");
+          return;
+        }
+        const subject = `Kitchen Note: ${recipe.title} (Nathani Family Recipes)`;
+        window.location.href = `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(msg)}`;
+      });
+    }
+
     document.getElementById("quickLogForm").addEventListener("submit", (e) => {
       e.preventDefault();
       const input = document.getElementById("quickLogInput");
+      const authorInput = document.getElementById("quickLogAuthor");
       const text = input.value.trim();
       if (!text) return;
+      const author = (authorInput?.value || "").trim();
+      if (author) localStorage.setItem(STORAGE_KEYS.author, author);
       const today = new Date().toISOString().slice(0, 10);
+      const label = author ? `${today} · ${author}` : today;
       const allLogs = loadJson(STORAGE_KEYS.logs, {});
       allLogs[recipe.id] = allLogs[recipe.id] || [];
-      allLogs[recipe.id].push({ label: today, text });
+      allLogs[recipe.id].push({ label, text });
       saveJson(STORAGE_KEYS.logs, allLogs);
-      showToast("Tasting note saved to kitchen log!");
+      showToast("Tasting note saved! Tap WhatsApp or Email to share with the family.");
       renderRecipeDetail(recipe);
     });
   }
@@ -1357,6 +1415,9 @@
   function formToRecipeAndMd(form) {
     const fd = new FormData(form);
     const title = String(fd.get("title") || "").trim();
+    const author = String(fd.get("author") || "").trim();
+    if (author) localStorage.setItem(STORAGE_KEYS.author, author);
+    const sourceLabel = author ? `Contributed by ${author} · Nathani Family Kitchen` : "Nathani Family Kitchen";
     const id = slugify(title);
     const today = new Date().toISOString().slice(0, 10);
     const dietary = String(fd.get("dietary") || "").split(",").map((s) => s.trim()).filter(Boolean);
@@ -1388,7 +1449,7 @@ servings_unit: servings
 difficulty: Medium
 rating: 5
 tested_dates: [${today}]
-source: Nathani Family Kitchen
+source: ${sourceLabel}
 image:
 image_is_reference: false
 key_ingredients: [${keyIngs.join(", ")}]
@@ -1406,7 +1467,7 @@ ${ingLines.map((l) => `- ${l}`).join("\n")}
 ${stepLines.map((l, i) => `${i + 1}. ${l}`).join("\n")}
 
 ## Tried & Tested Log
-- **${today}:** Added to Nathani Family Recipes cookbook.
+- **${author ? `${today} · ${author}` : today}:** Contributed to Nathani Family Recipes cookbook.
 `;
 
     const recipeObj = {
@@ -1430,7 +1491,7 @@ ${stepLines.map((l, i) => `${i + 1}. ${l}`).join("\n")}
       difficulty: "Medium",
       rating: 5,
       tested_dates: [today],
-      source: "Nathani Family Recipes (Browser Draft)",
+      source: `${sourceLabel} (Browser Draft)`,
       image: "",
       image_is_reference: false,
       key_ingredients: keyIngs,
@@ -1636,6 +1697,23 @@ ${stepLines.map((l, i) => `${i + 1}. ${l}`).join("\n")}
     document.getElementById("addModalBackdrop").addEventListener("click", () => toggleAddModal(false));
 
     const form = document.getElementById("newRecipeForm");
+    document.getElementById("sendRecipeWaBtn").addEventListener("click", () => {
+      if (!form.reportValidity()) return;
+      const { recipeObj, md } = formToRecipeAndMd(form);
+      const msg = `New Family Recipe: ${recipeObj.title}\nSave as: recipes/${recipeObj.id}.md\n\n${md}`;
+      window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+      showToast("Opening WhatsApp with your formatted recipe!");
+    });
+
+    document.getElementById("sendRecipeEmailBtn").addEventListener("click", () => {
+      if (!form.reportValidity()) return;
+      const { recipeObj, md } = formToRecipeAndMd(form);
+      const subject = `New Family Recipe: ${recipeObj.title} (Nathani Family Recipes)`;
+      const body = `Save as: recipes/${recipeObj.id}.md\n\n${md}`;
+      window.location.href = `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      showToast("Opening email draft with your formatted recipe!");
+    });
+
     document.getElementById("downloadMdBtn").addEventListener("click", () => {
       if (!form.reportValidity()) return;
       const { recipeObj, md } = formToRecipeAndMd(form);
@@ -1687,6 +1765,11 @@ ${stepLines.map((l, i) => `${i + 1}. ${l}`).join("\n")}
   function toggleAddModal(open) {
     document.getElementById("addModal").classList.toggle("hidden", !open);
     document.getElementById("addModalBackdrop").classList.toggle("hidden", !open);
+    if (open) {
+      const authorEl = document.getElementById("newRecipeAuthor");
+      const saved = localStorage.getItem(STORAGE_KEYS.author) || "";
+      if (authorEl && !authorEl.value && saved) authorEl.value = saved;
+    }
   }
 
   document.addEventListener("DOMContentLoaded", init);
