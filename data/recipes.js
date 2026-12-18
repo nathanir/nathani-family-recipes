@@ -3,7 +3,7 @@ window.COOKBOOK_DATA = {
   "cookbook": {
     "title": "Nathani Family Recipes",
     "subtitle": "Tried & Tested Family Cookbook",
-    "compiled_at": "2026-12-02T11:40:55",
+    "compiled_at": "2026-12-18T17:50:47",
     "course_order": [
       "Breakfast & Brunch",
       "Appetizers & Snacks",
@@ -27,6 +27,357 @@ window.COOKBOOK_DATA = {
     ]
   },
   "recipes": [
+    {
+      "id": "creamy-cabbage-potato-chowder",
+      "file": "recipes/creamy-cabbage-potato-chowder.md",
+      "title": "Creamy Cabbage & Potato Chowder",
+      "subtitle": "Hearty one-pot cabbage and Yukon Gold potato chowder in a velvety savory broth with smoky bacon, fresh thyme, and a bright splash of apple cider vinegar",
+      "cuisine": "American",
+      "subcuisine": "Homestyle Comfort",
+      "item_type": "meal",
+      "category": "Soups",
+      "dietary": [
+        "NV",
+        "Veg-Adaptable",
+        "Nut-Free"
+      ],
+      "tags": [
+        "Tried & Tested",
+        "Comfort Food",
+        "One-Pot",
+        "Weeknight",
+        "Make-Ahead",
+        "Soup"
+      ],
+      "spice_level": 1,
+      "prep_time": 15,
+      "cook_time": 35,
+      "rest_time": 0,
+      "total_time": 50,
+      "servings": 4.0,
+      "servings_unit": "servings",
+      "difficulty": "Easy",
+      "rating": 5,
+      "tested_dates": [
+        "2026-12-18"
+      ],
+      "source": "Nathani Family Kitchen",
+      "image": "",
+      "image_is_reference": false,
+      "image_credit": "",
+      "gallery": [],
+      "key_ingredients": [
+        "Green Cabbage",
+        "Yukon Gold Potatoes",
+        "Bacon",
+        "Heavy Cream",
+        "Carrots",
+        "Celery",
+        "Thyme",
+        "Apple Cider Vinegar"
+      ],
+      "related_prep": [],
+      "pairings": [
+        "Toasted Sourdough Bread",
+        "Crusty Garlic Bread",
+        "Crisp Green Salad"
+      ],
+      "story": "A deeply comforting, velvety one-pot chowder that transforms humble green cabbage and buttery Yukon Gold potatoes into a sweet, rich, spoon-coating soup. Rendering crisp bacon first builds a smoky foundation, simmering the cabbage uncovered keeps it sweet and tender-crisp rather than sulfurous, and a final splash of apple cider vinegar brightens the creamy broth right before serving. Especially hearty served alongside thick slices of toasted sourdough.",
+      "ingredients": [
+        {
+          "group": "For the Chowder Base",
+          "items": [
+            {
+              "amount": 4.0,
+              "amount_raw": "4",
+              "unit": "strips",
+              "item": "Thick-cut bacon",
+              "note": "diced (for vegetarian: swap with 2 tbsp olive oil + 1/2 tsp smoked paprika)",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "tbsp",
+              "item": "Unsalted butter",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "large",
+              "item": "Yellow onion",
+              "note": "finely diced",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "medium",
+              "item": "Carrots",
+              "note": "diced",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "stalks",
+              "item": "Celery",
+              "note": "diced",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 3.0,
+              "amount_raw": "3",
+              "unit": "cloves",
+              "item": "Garlic",
+              "note": "minced",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 3.0,
+              "amount_raw": "3",
+              "unit": "tbsp",
+              "item": "All-purpose flour",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            }
+          ]
+        },
+        {
+          "group": "For the Broth, Potatoes & Cabbage",
+          "items": [
+            {
+              "amount": 4.0,
+              "amount_raw": "4",
+              "unit": "cups",
+              "item": "Chicken or vegetable broth",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 450.0,
+              "amount_raw": "450",
+              "unit": "g",
+              "item": "Yukon Gold potatoes",
+              "note": "approx. 1 lb, peeled and cut into 1/2-inch cubes",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.5,
+              "amount_raw": "1/2",
+              "unit": "medium",
+              "item": "Green cabbage",
+              "note": "approx. 5–6 cups, cored and chopped into 1-inch bite-sized squares",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "tsp",
+              "item": "Fresh thyme leaves",
+              "note": "or 1/2 tsp dried thyme",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "leaf",
+              "item": "Bay leaf",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            }
+          ]
+        },
+        {
+          "group": "To Finish & Garnish",
+          "items": [
+            {
+              "amount": 0.75,
+              "amount_raw": "3/4",
+              "unit": "cup",
+              "item": "Heavy cream",
+              "note": "or half-and-half, brought to room temperature",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "tsp",
+              "item": "Apple cider vinegar",
+              "note": "1–2 tsp to taste, or fresh lemon juice",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": null,
+              "amount_raw": "",
+              "unit": "",
+              "item": "Salt and freshly cracked black pepper, to taste",
+              "note": "",
+              "jain_swap": "",
+              "scalable": false
+            },
+            {
+              "amount": 0.5,
+              "amount_raw": "1/2",
+              "unit": "cup",
+              "item": "Sharp cheddar cheese",
+              "note": "optional, freshly shredded for garnish",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "tbsp",
+              "item": "Fresh chives or dill",
+              "note": "optional, finely sliced",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": null,
+              "amount_raw": "",
+              "unit": "",
+              "item": "Toasted sourdough bread, for serving",
+              "note": "",
+              "jain_swap": "",
+              "scalable": false
+            }
+          ]
+        }
+      ],
+      "method": [
+        {
+          "phase": "Build the Savory Base",
+          "steps": [
+            {
+              "title": "Render the Bacon",
+              "text": "Cook the diced bacon in a heavy-bottomed pot or Dutch oven over medium heat until crispy. Transfer the crisp bacon to a paper-towel-lined plate for garnish, leaving about 1 tbsp of drippings in the pot.",
+              "timer_seconds": 360,
+              "timer_label": "6m",
+              "tips": []
+            },
+            {
+              "title": "Sauté the Aromatics",
+              "text": "Add the butter to the pot. Once melted, add the onion, carrots, and celery with a pinch of salt and cook until softened and translucent without heavily browning. Stir in the minced garlic and thyme and cook until fragrant.",
+              "timer_seconds": 420,
+              "timer_label": "7m",
+              "tips": []
+            },
+            {
+              "title": "Cook the Roux",
+              "text": "Sprinkle the flour over the vegetables and stir constantly until the raw flour smell disappears and the vegetables look evenly coated.",
+              "timer_seconds": 120,
+              "timer_label": "2m",
+              "tips": []
+            }
+          ]
+        },
+        {
+          "phase": "Simmer Potatoes & Cabbage",
+          "steps": [
+            {
+              "title": "Simmer Potatoes First",
+              "text": "Slowly whisk in the broth, scraping up any browned bits from the bottom of the pot. Add the diced Yukon Gold potatoes and bay leaf. Bring to a boil, then reduce to a gentle simmer until the potatoes are just starting to get tender.",
+              "timer_seconds": 540,
+              "timer_label": "9m",
+              "tips": [
+                "Yukon Golds are ideal here—they hold their shape while releasing just enough starch to give the broth body. Russets break down into a thicker mash-like base; red potatoes stay firmer."
+              ]
+            },
+            {
+              "title": "Simmer the Cabbage Uncovered",
+              "text": "Stir in the chopped cabbage and simmer uncovered until the cabbage is tender-crisp and sweet and the potatoes are fully cooked.",
+              "timer_seconds": 660,
+              "timer_label": "11m",
+              "tips": [
+                "Leave the pot uncovered while the cabbage simmers so volatile sulfur compounds escape—this prevents a \"boiled cabbage\" smell and keeps the flavor sweet and mild.",
+                "For extra depth when you have 5 spare minutes, sauté the cabbage in a bit of butter first until the edges lightly char before adding the broth for a sweeter, nuttier finish."
+              ]
+            }
+          ]
+        },
+        {
+          "phase": "Finish & Serve",
+          "steps": [
+            {
+              "title": "Enrich with Cream & Acid",
+              "text": "Remove the bay leaf. For a thicker soup without extra cream, mash a ladleful of potatoes directly against the side of the pot (or blend 1 cup of the soup). Reduce heat to low and slowly stir in the room-temperature cream; warm gently without boiling. Turn off the heat, stir in the apple cider vinegar, and season generously with salt and black pepper.",
+              "timer_seconds": 180,
+              "timer_label": "3m",
+              "tips": [
+                "Never let the chowder boil after adding dairy, or it can curdle. Don't skip the vinegar or lemon juice at the end—it wakes up the rich dairy and highlights the sweetness of the cabbage."
+              ]
+            },
+            {
+              "title": "Garnish & Serve",
+              "text": "Ladle into warm bowls and top with the reserved crispy bacon, freshly shredded cheddar, chopped chives or dill, and extra cracked black pepper. Serve hot with toasted sourdough bread.",
+              "timer_seconds": 0,
+              "timer_label": "",
+              "tips": []
+            }
+          ]
+        }
+      ],
+      "chefs_notes": [
+        {
+          "label": "Cut Cabbage into Squares, Not Shreds",
+          "text": "1-inch bite-sized squares hold their texture better in chowder and fit cleanly on a spoon without dangling."
+        },
+        {
+          "label": "Natural Thickening Trick",
+          "text": "Mash a ladleful of cooked potatoes against the side of the pot (or puree 1 cup of the soup before adding cream) for velvety body without extra heavy cream."
+        },
+        {
+          "label": "Flavor Variation — Smoky & Hearty",
+          "text": "Swap the bacon for sliced kielbasa or smoked sausage, and add 1/2 tsp caraway seeds with the garlic and thyme."
+        },
+        {
+          "label": "Flavor Variation — Cheesy Chowder",
+          "text": "Stir in 1 cup freshly grated sharp cheddar or Gruyère off the heat until melted (avoid pre-shredded cheese, whose anti-caking starch makes soup grainy)."
+        },
+        {
+          "label": "Make-Ahead & Storage",
+          "text": "Keeps refrigerated for up to 4 days—the flavor deepens noticeably on day two. Reheat gently over low heat with a splash of broth to loosen. Skip freezing if made with heavy cream and potatoes, as both can turn grainy when thawed."
+        }
+      ],
+      "dietary_adaptations": [
+        {
+          "label": "Vegetarian Version",
+          "text": "Omit the bacon and start with 2 tbsp olive oil plus 1/2 tsp smoked paprika along with the butter, and use vegetable broth."
+        },
+        {
+          "label": "Dairy-Free Version",
+          "text": "Use olive oil in place of butter and finish with full-fat unsweetened coconut milk or cashew cream instead of heavy cream."
+        },
+        {
+          "label": "Gluten-Free Version",
+          "text": "Swap the all-purpose flour for a gluten-free 1:1 flour blend, or omit the flour and thicken at the end by mashing/blending 1 to 1.5 cups of the cooked potatoes and broth (or whisking in a 1 tbsp cornstarch + 2 tbsp cold water slurry)."
+        }
+      ],
+      "tasting_log": [
+        {
+          "label": "2026-12-18",
+          "text": "Delicious, hearty with toasted sourdough."
+        }
+      ]
+    },
     {
       "id": "cacao-chia-sweet-potato-pudding",
       "file": "recipes/cacao-chia-sweet-potato-pudding.md",
@@ -919,6 +1270,482 @@ window.COOKBOOK_DATA = {
         {
           "label": "2026-12-01",
           "text": "Imported from Gemini Chat (`Low-Glycemic Sweet Potato Recipes`)."
+        }
+      ]
+    },
+    {
+      "id": "sindhi-dal-pakwan",
+      "file": "recipes/sindhi-dal-pakwan.md",
+      "title": "Sindhi Dal Pakwan",
+      "subtitle": "Tangy, velvety chana dal layered over oven-crisped store-bought pakwans with a vibrant Sindhi chutney and crunch topping bar",
+      "cuisine": "Indian",
+      "subcuisine": "Sindhi",
+      "item_type": "meal",
+      "category": "Breakfast & Brunch",
+      "dietary": [
+        "Veg",
+        "Eggless",
+        "Jain-Adaptable",
+        "Nut-Free"
+      ],
+      "tags": [
+        "Tried & Tested",
+        "Breakfast",
+        "Brunch",
+        "Crowd Pleaser",
+        "Make-Ahead",
+        "Street Food"
+      ],
+      "spice_level": 2,
+      "prep_time": 15,
+      "cook_time": 25,
+      "rest_time": 120,
+      "total_time": 160,
+      "servings": 4.0,
+      "servings_unit": "servings",
+      "difficulty": "Easy",
+      "rating": 5,
+      "tested_dates": [
+        "2026-12-18"
+      ],
+      "source": "Nisha Madhulika (nishamadhulika.com/343-sindhi-dal-pakwan-recipe.html) · Enhanced in Nathani Family Kitchen",
+      "image": "",
+      "image_is_reference": false,
+      "image_credit": "",
+      "gallery": [],
+      "key_ingredients": [
+        "Chana Dal",
+        "Yellow Moong Dal",
+        "Store-Bought Pakwan",
+        "Tomatoes",
+        "Ginger",
+        "Green Chilies",
+        "Amchur",
+        "Roasted Cumin",
+        "Tamarind Chutney",
+        "Green Chutney"
+      ],
+      "related_prep": [],
+      "pairings": [
+        "Sweet Tamarind-Date Chutney",
+        "Spicy Mint-Coriander Chutney",
+        "Masala Chai",
+        "Cut Fresh Fruits"
+      ],
+      "story": "Built on Nisha Madhulika's clean, dependable homestyle Sindhi Dal Pakwan base—and upgraded with a few targeted Sindhi breakfast-shop touches while skipping the hassle of deep-frying at home. A spoonful of yellow moong dal (or lightly mashing a portion of the chana dal) gives the broth a velvety, clinging body around intact chana dal grains, while amchur, roasted cumin, and a pinch of black salt bring the signature *chatpata* tang.\n\nUsing store-bought pakwans refreshed for 5 minutes in a warm oven keeps morning prep stress-free, and setting out a build-your-own topping bar of chutneys, crisp ice-water-soaked red onions, nylon sev, and pomegranate turns this into an effortless showstopper for Sunday brunch hosting.",
+      "ingredients": [
+        {
+          "group": "For the Boiled Dal",
+          "items": [
+            {
+              "amount": 200.0,
+              "amount_raw": "200",
+              "unit": "g",
+              "item": "Chana dal (split Bengal gram)",
+              "note": "approx. 1 cup, washed well and soaked for 2 hours",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "tbsp",
+              "item": "Yellow moong dal",
+              "note": "optional, gives a velvety clinging body while chana dal grains stay intact",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 400.0,
+              "amount_raw": "400",
+              "unit": "ml",
+              "item": "Water",
+              "note": "approx. 2 cups, plus extra hot water to adjust final consistency",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.25,
+              "amount_raw": "0.25",
+              "unit": "tsp",
+              "item": "Turmeric powder",
+              "note": "colors the dal golden from the inside out",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.75,
+              "amount_raw": "0.75",
+              "unit": "tsp",
+              "item": "Salt",
+              "note": "adjust after tasting with your store-bought pakwans",
+              "jain_swap": "",
+              "scalable": true
+            }
+          ]
+        },
+        {
+          "group": "For the Masala & Base Tempering",
+          "items": [
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "tbsp",
+              "item": "Ghee or neutral oil",
+              "note": "1–2 tbsp",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "medium",
+              "item": "Tomatoes",
+              "note": "roughly chopped for grinding",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 3.0,
+              "amount_raw": "3",
+              "unit": "whole",
+              "item": "Green chilies",
+              "note": "2–4 to taste, for grinding",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "inch",
+              "item": "Fresh ginger",
+              "note": "half roughly chopped for grinding, half cut into thin juliennes",
+              "jain_swap": "Replace with 1/2 tsp dry ginger powder (sonth) in the masala and omit juliennes",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "pinch",
+              "item": "Asafoetida (hing)",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.5,
+              "amount_raw": "0.5",
+              "unit": "tsp",
+              "item": "Cumin seeds (jeera)",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.25,
+              "amount_raw": "0.25",
+              "unit": "tsp",
+              "item": "Turmeric powder",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.5,
+              "amount_raw": "1.5",
+              "unit": "tsp",
+              "item": "Coriander powder (dhania)",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.25,
+              "amount_raw": "0.25",
+              "unit": "tsp",
+              "item": "Red chili powder",
+              "note": "adjust to taste",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.25,
+              "amount_raw": "0.25",
+              "unit": "tsp",
+              "item": "Garam masala",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "tsp",
+              "item": "Amchur (dry mango powder)",
+              "note": "3/4–1 tsp, or swap with 1–2 tsp tamarind pulp for authentic Sindhi tang",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.5,
+              "amount_raw": "0.5",
+              "unit": "tsp",
+              "item": "Roasted cumin powder (bhuna jeera)",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.25,
+              "amount_raw": "0.25",
+              "unit": "tsp",
+              "item": "Black salt (kala namak)",
+              "note": "pinch to 1/4 tsp for chatpata lift",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "tbsp",
+              "item": "Fresh coriander leaves",
+              "note": "finely chopped",
+              "jain_swap": "",
+              "scalable": true
+            }
+          ]
+        },
+        {
+          "group": "For the Optional Finishing Tadka (For Hosting)",
+          "items": [
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "tbsp",
+              "item": "Ghee",
+              "note": "hot, for blooming right before serving",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.5,
+              "amount_raw": "0.5",
+              "unit": "tsp",
+              "item": "Kashmiri red chili powder",
+              "note": "vivid color with gentle heat",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "pinch",
+              "item": "Asafoetida (hing)",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            }
+          ]
+        },
+        {
+          "group": "For the Pakwans & DIY Topping Bar",
+          "items": [
+            {
+              "amount": 8.0,
+              "amount_raw": "8",
+              "unit": "pieces",
+              "item": "Store-bought pakwans",
+              "note": "crisp Sindhi pakwans (zero deep-frying needed)",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.25,
+              "amount_raw": "0.25",
+              "unit": "tsp",
+              "item": "Chaat masala",
+              "note": "optional, for dusting warm pakwans and topping the dal",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.5,
+              "amount_raw": "0.5",
+              "unit": "cup",
+              "item": "Sweet tamarind-date chutney (imli-khajoor)",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.5,
+              "amount_raw": "0.5",
+              "unit": "cup",
+              "item": "Spicy mint-coriander chutney (green chutney)",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "medium",
+              "item": "Red onion",
+              "note": "finely chopped, soaked in ice water 10 min and drained",
+              "jain_swap": "Omit red onion; double up on finely chopped deseeded tomatoes and pomegranate",
+              "scalable": true
+            },
+            {
+              "amount": 0.5,
+              "amount_raw": "0.5",
+              "unit": "cup",
+              "item": "Nylon sev",
+              "note": "thin crispy chickpea noodles",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.25,
+              "amount_raw": "0.25",
+              "unit": "cup",
+              "item": "Pomegranate arils (anaar)",
+              "note": "optional, for bright color and sweet-tart pop",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "whole",
+              "item": "Lemon",
+              "note": "cut into wedges, for squeezing fresh",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": null,
+              "amount_raw": "",
+              "unit": "",
+              "item": "Fresh coriander leaves, finely sliced green chilies, and reserved ginger juliennes, for garnish",
+              "note": "",
+              "jain_swap": "",
+              "scalable": false
+            }
+          ]
+        }
+      ],
+      "method": [
+        {
+          "phase": "Soak & Boil the Dal",
+          "steps": [
+            {
+              "title": "Soak the Dal",
+              "text": "Rinse the chana dal (and optional yellow moong dal) until the water runs clear, then soak in plenty of water until plump.",
+              "timer_seconds": 7200,
+              "timer_label": "2h",
+              "tips": []
+            },
+            {
+              "title": "Pressure Cook Until Tender-Intact",
+              "text": "Drain the soaked dal and place it in a pressure cooker with 400 ml water, 1/4 tsp turmeric, and 3/4 tsp salt. Cook on high heat until the first whistle, then lower the flame to low and simmer gently. Turn off the heat and let the pressure release naturally.",
+              "timer_seconds": 360,
+              "timer_label": "6m",
+              "tips": [
+                "The chana dal grains should mash effortlessly between your fingers yet still hold their individual shape. If you skipped the moong dal, lightly mash 15–20% of the cooked chana dal against the pot with the back of a ladle so the liquid clings rather than running off the pakwan."
+              ]
+            }
+          ]
+        },
+        {
+          "phase": "Prepare the Masala & Simmer",
+          "steps": [
+            {
+              "title": "Grind the Tomato-Ginger-Chili Paste",
+              "text": "While the dal cooks, blend the tomatoes, green chilies, and half of the ginger into a smooth paste. Keep the remaining ginger thinly julienned.",
+              "timer_seconds": 0,
+              "timer_label": "",
+              "tips": []
+            },
+            {
+              "title": "Temper & Roast the Masala",
+              "text": "Heat 1–2 tbsp ghee or oil in a kadhai or heavy pan over medium heat. Add hing and cumin seeds and let them crackle. Lower the heat, add 1/4 tsp turmeric, coriander powder, the tomato-ginger-chili paste, and most of the ginger juliennes (reserve a few for garnish). Sauté continuously until the masala darkens slightly and oil separates cleanly at the edges.",
+              "timer_seconds": 360,
+              "timer_label": "6m",
+              "tips": []
+            },
+            {
+              "title": "Simmer & Build Tang",
+              "text": "Pour the cooked dal (with its liquid) into the masala. Stir in the red chili powder, garam masala, amchur (or tamarind pulp), roasted cumin powder, and black salt. Splash in a little hot water if needed for a medium-thick, spoon-coating consistency, and simmer gently so the flavors meld. Stir in chopped fresh coriander leaves and turn off the heat.",
+              "timer_seconds": 240,
+              "timer_label": "4m",
+              "tips": [
+                "Taste the dal alongside a broken piece of your store-bought pakwan before finalizing salt—packaged pakwans are sometimes saltier than homemade ones."
+              ]
+            }
+          ]
+        },
+        {
+          "phase": "Refresh the Store-Bought Pakwans & Serve",
+          "steps": [
+            {
+              "title": "Oven-Crisp the Pakwans",
+              "text": "Preheat the oven to 325°F (160°C). Arrange store-bought pakwans in a single layer on a baking sheet and warm until crisp and aromatic (or 2–3 minutes in an air fryer).",
+              "timer_seconds": 300,
+              "timer_label": "5m",
+              "tips": [
+                "This 5-minute warm-up drives out stored-bag humidity and wakes up the ajwain and cumin aroma so they taste bakery-fresh. If your store-bought pakwans taste mildly seasoned, lightly dust them with chaat masala or roasted cumin powder right out of the oven."
+              ]
+            },
+            {
+              "title": "Optional Finishing Tadka & Topping Bar",
+              "text": "Right before serving, heat 1 tbsp ghee in a tiny tadka pan until hot, remove from heat, bloom a pinch of hing and 1/2 tsp Kashmiri red chili powder, and drizzle over the warm dal bowl. Serve alongside the crisped pakwans and small bowls of sweet tamarind chutney, green chutney, ice-water-soaked red onions, nylon sev, pomegranate arils, fresh cilantro, ginger juliennes, and lemon wedges.",
+              "timer_seconds": 0,
+              "timer_label": "",
+              "tips": []
+            }
+          ]
+        }
+      ],
+      "chefs_notes": [
+        {
+          "label": "Why No Deep-Frying Works",
+          "text": "Good store-bought Sindhi pakwans refreshed for 4–5 minutes at 325°F (160°C) give 95% of the fresh-fried experience with zero oil splatter or kitchen odor—especially useful when hosting a multi-item morning brunch alongside quiche and sandwiches."
+        },
+        {
+          "label": "Ice-Water Onion Trick",
+          "text": "Soaking finely chopped red onions in ice-cold water for 10 minutes and draining thoroughly removes harsh raw bite while making them extra crisp."
+        },
+        {
+          "label": "Make-Ahead & Reheating",
+          "text": "The chana dal tastes even better made the night before. It will thicken in the refrigerator—reheat gently with a splash of hot water and save the fresh lemon juice, coriander, and optional Kashmiri chili ghee *tadka* for right before serving."
+        },
+        {
+          "label": "Brunch Serving Tip",
+          "text": "For mixed breakfast spreads, break large pakwans into generous wedges or pick smaller 4–5 inch store-bought pakwans so guests can build neat bites alongside other dishes."
+        },
+        {
+          "label": "Optional Aloo Topper",
+          "text": "For an Ulhasnagar-style extra flourish without deep-frying, toss air-fried or pan-crisped tiny potato cubes with chaat masala and red chili powder and add them to the topping bar."
+        }
+      ],
+      "dietary_adaptations": [
+        {
+          "label": "Naturally Vegetarian, Eggless & Nut-Free",
+          "text": "Completely meat-free and egg-free, making it an ideal hearty centerpiece when hosting both vegetarian and non-vegetarian guests."
+        },
+        {
+          "label": "Jain Adaptation",
+          "text": "Toggle *\"Highlight Jain Substitutions\"* above. Nisha's dal base is already onion- and garlic-free—simply swap fresh ginger for 1/2 tsp *sonth* (dry ginger powder) and omit the raw red onion garnish in favor of deseeded finely chopped tomatoes, pomegranate, sev, and chutneys."
+        },
+        {
+          "label": "Vegan / Dairy-Free Swap",
+          "text": "Use neutral oil instead of ghee for both the base tempering and optional finishing *tadka* (and verify store-bought pakwans were fried in vegetable oil rather than ghee)."
+        }
+      ],
+      "tasting_log": [
+        {
+          "label": "2026-12-18",
+          "text": "Adapted from Nisha Madhulika's go-to Sindhi Dal Pakwan recipe with moong-dal body trick, amchur/bhuna jeera/kala namak tang upgrades, oven-refreshed store-bought pakwans, and DIY brunch topping bar for Sunday morning resident breakfast."
         }
       ]
     },
@@ -2773,6 +3600,402 @@ window.COOKBOOK_DATA = {
         {
           "label": "2026-12-02",
           "text": "Cooked and photographed in Rajesh's kitchen; dish photo editorially styled and added to the cookbook."
+        }
+      ]
+    },
+    {
+      "id": "slow-cooker-italian-goat-ragu",
+      "file": "recipes/slow-cooker-italian-goat-ragu.md",
+      "title": "Slow-Cooker Italian Goat Ragù",
+      "subtitle": "Fall-apart Southern Italian ragù di capra slow-braised in red wine, crushed tomatoes, soffritto, and rosemary for wide pappardelle ribbons",
+      "cuisine": "Italian",
+      "subcuisine": "Southern Italian (Calabria & Sicily)",
+      "item_type": "meal",
+      "category": "Mains",
+      "dietary": [
+        "NV",
+        "Nut-Free"
+      ],
+      "tags": [
+        "Slow Cooker",
+        "Make-Ahead",
+        "Crowd Pleaser",
+        "Comfort Food",
+        "Freezer-Friendly",
+        "Pasta"
+      ],
+      "spice_level": 1,
+      "prep_time": 25,
+      "cook_time": 450,
+      "rest_time": 0,
+      "total_time": 475,
+      "servings": 6.0,
+      "servings_unit": "servings",
+      "difficulty": "Medium",
+      "rating": 5,
+      "tested_dates": [],
+      "source": "Southern Italian Ragù di Capra (Added 2026-12-09)",
+      "image": "",
+      "image_is_reference": false,
+      "image_credit": "",
+      "gallery": [],
+      "key_ingredients": [
+        "Goat Meat",
+        "Crushed Tomatoes",
+        "Red Wine",
+        "Rosemary",
+        "Thyme",
+        "Pecorino Romano",
+        "Pappardelle"
+      ],
+      "related_prep": [],
+      "pairings": [
+        "Pappardelle Pasta",
+        "Creamy Polenta",
+        "Crusty Sourdough Bread",
+        "Arugula Lemon Salad"
+      ],
+      "story": "Deeply rooted in Southern Italian home cooking across Calabria, Sicily, and Sardinia, *ragù di capra* turns lean, earthy goat meat into a velvety, deeply savory pasta sauce. Because goat is rich in connective tissue and low in marbling, the slow cooker is the ideal vehicle—hours of gentle, moist heat melt the collagen right off the bone into a glossy sauce without drying out the meat.\n\nSearing the meat first, building a sweet caramelized *soffritto*, deglazing with dry Italian red wine, and tossing the finished ragù with al dente pappardelle and starchy pasta water (*mantecatura*) delivers true trattoria depth with minimal hands-on time.",
+      "ingredients": [
+        {
+          "group": "For the Goat & Searing",
+          "items": [
+            {
+              "amount": 1.3,
+              "amount_raw": "1.3",
+              "unit": "kg",
+              "item": "Bone-in goat shoulder, neck, or leg",
+              "note": "cut into large 2–3 inch chunks (approx. 3 lbs; boneless also works, though bones add gelatin and body)",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 3.0,
+              "amount_raw": "3",
+              "unit": "tbsp",
+              "item": "Extra-virgin olive oil",
+              "note": "divided",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": null,
+              "amount_raw": "",
+              "unit": "",
+              "item": "Sea salt and freshly cracked black pepper, to taste",
+              "note": "",
+              "jain_swap": "",
+              "scalable": false
+            }
+          ]
+        },
+        {
+          "group": "For the Soffritto (Aromatics)",
+          "items": [
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "large",
+              "item": "Yellow onion",
+              "note": "finely diced",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "medium",
+              "item": "Carrots",
+              "note": "finely diced",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "stalks",
+              "item": "Celery",
+              "note": "finely diced",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 5.0,
+              "amount_raw": "5",
+              "unit": "cloves",
+              "item": "Garlic",
+              "note": "finely minced",
+              "jain_swap": "",
+              "scalable": true
+            }
+          ]
+        },
+        {
+          "group": "For the Braising Sauce",
+          "items": [
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "tbsp",
+              "item": "Tomato paste",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "cup",
+              "item": "Dry Italian red wine",
+              "note": "Chianti, Sangiovese, or Nero d'Avola (alcohol-free: extra stock + 1 tbsp red wine vinegar)",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 800.0,
+              "amount_raw": "800",
+              "unit": "g",
+              "item": "Crushed San Marzano tomatoes or tomato passata",
+              "note": "1 large 28 oz can",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.75,
+              "amount_raw": "3/4",
+              "unit": "cup",
+              "item": "Low-sodium beef or chicken stock",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "piece",
+              "item": "Parmigiano-Reggiano rind",
+              "note": "optional, adds rich umami depth",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "sprigs",
+              "item": "Fresh rosemary",
+              "note": "tied with thyme using kitchen twine",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 4.0,
+              "amount_raw": "4",
+              "unit": "sprigs",
+              "item": "Fresh thyme",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "leaves",
+              "item": "Bay leaves",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.25,
+              "amount_raw": "1/4",
+              "unit": "tsp",
+              "item": "Crushed red pepper flakes",
+              "note": "optional, for a subtle Calabrian kick",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "tsp",
+              "item": "Worcestershire sauce",
+              "note": "optional, balances tomato acidity",
+              "jain_swap": "",
+              "scalable": true
+            }
+          ]
+        },
+        {
+          "group": "To Serve & Finish",
+          "items": [
+            {
+              "amount": 450.0,
+              "amount_raw": "450",
+              "unit": "g",
+              "item": "Pappardelle pasta",
+              "note": "dried or fresh (or rigatoni / tagliatelle)",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "tbsp",
+              "item": "Unsalted butter",
+              "note": "or good extra-virgin olive oil, for mantecatura",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.75,
+              "amount_raw": "3/4",
+              "unit": "cup",
+              "item": "Pecorino Romano or Parmigiano-Reggiano",
+              "note": "freshly grated, plus extra for the table",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 3.0,
+              "amount_raw": "3",
+              "unit": "tbsp",
+              "item": "Fresh flat-leaf parsley or mint",
+              "note": "chopped (mint is a classic Sicilian pairing for goat)",
+              "jain_swap": "",
+              "scalable": true
+            }
+          ]
+        }
+      ],
+      "method": [
+        {
+          "phase": "Prep & Sear the Goat",
+          "steps": [
+            {
+              "title": "Dry & Season the Meat",
+              "text": "Pat the goat chunks thoroughly dry with paper towels and season generously on all sides with sea salt and freshly cracked black pepper.",
+              "timer_seconds": 0,
+              "timer_label": "",
+              "tips": [
+                "Only if using older or strongly scented goat, toss the raw chunks in 1/2 cup red wine plus a splash of vinegar for 30 minutes, then drain and pat completely dry before searing."
+              ]
+            },
+            {
+              "title": "Sear in Batches",
+              "text": "Heat 2 tbsp olive oil in a heavy skillet over medium-high heat. Brown the goat in 2 uncrowded batches until deeply browned on all sides, about 2–3 minutes per side. Transfer the browned meat to the slow cooker.",
+              "timer_seconds": 360,
+              "timer_label": "6m",
+              "tips": []
+            }
+          ]
+        },
+        {
+          "phase": "Build the Soffritto & Deglaze",
+          "steps": [
+            {
+              "title": "Caramelize the Soffritto",
+              "text": "Lower the skillet to medium heat and add the remaining 1 tbsp olive oil if dry. Add the finely diced onion, carrots, and celery with a pinch of salt and sauté until soft, sweet, and lightly golden.",
+              "timer_seconds": 600,
+              "timer_label": "10m",
+              "tips": []
+            },
+            {
+              "title": "Bloom Garlic & Tomato Paste",
+              "text": "Stir in the minced garlic and tomato paste, cooking and stirring constantly until fragrant and the paste darkens slightly to a brick-red color.",
+              "timer_seconds": 120,
+              "timer_label": "2m",
+              "tips": []
+            },
+            {
+              "title": "Deglaze with Red Wine",
+              "text": "Pour in the red wine and scrape up all the browned bits from the bottom of the pan with a wooden spoon. Simmer until the raw alcohol cooks off and the liquid reduces by about half, then pour everything into the slow cooker over the goat.",
+              "timer_seconds": 240,
+              "timer_label": "4m",
+              "tips": []
+            }
+          ]
+        },
+        {
+          "phase": "Slow Braise & Shred",
+          "steps": [
+            {
+              "title": "Low & Slow Braise",
+              "text": "Add the crushed tomatoes (or passata), stock, tied rosemary and thyme, bay leaves, red pepper flakes, Worcestershire sauce (if using), and Parmigiano rind to the slow cooker. Stir gently so the liquid comes most of the way up the meat. Cover and cook on **LOW for 7–8 hours** (or **HIGH for 4.5–5 hours**) until the meat shreds effortlessly with a fork.",
+              "timer_seconds": 27000,
+              "timer_label": "7h 30m",
+              "tips": [
+                "Resist lifting the lid early—each peek drops the internal temperature. Older goat cuts may need the full 8 hours to become completely melt-in-the-mouth tender."
+              ]
+            },
+            {
+              "title": "Shred & Reduce",
+              "text": "Remove and discard the bones, bay leaves, herb bundle, and any remaining piece of cheese rind. Shred the tender goat into chunky strands directly in the pot using two forks, stirring it back into the sauce. If the ragù is looser than you like, leave the lid off on **HIGH** (or simmer briefly on the stove) until thick and glossy. Taste and adjust salt and pepper.",
+              "timer_seconds": 1200,
+              "timer_label": "20m",
+              "tips": []
+            }
+          ]
+        },
+        {
+          "phase": "Finish with Pasta (*Mantecatura*)",
+          "steps": [
+            {
+              "title": "Marry Pasta & Ragù",
+              "text": "Boil the pappardelle in generously salted water until 1 minute shy of al dente, reserving 1/2 cup of starchy pasta cooking water before draining. In a large warm skillet over medium heat, toss the drained pasta with plenty of ragù, a splash of pasta water, and the butter until the sauce emulsifies and clings to every ribbon.",
+              "timer_seconds": 60,
+              "timer_label": "1m",
+              "tips": []
+            },
+            {
+              "title": "Plate & Garnish",
+              "text": "Serve immediately topped with freshly grated Pecorino Romano (or Parmigiano-Reggiano) and chopped parsley or torn fresh mint.",
+              "timer_seconds": 0,
+              "timer_label": "",
+              "tips": []
+            }
+          ]
+        }
+      ],
+      "chefs_notes": [
+        {
+          "label": "Why Pappardelle & Pecorino",
+          "text": "Wide, flat egg ribbons hold heavy shredded meat sauces far better than thin spaghetti, and the sharp, salty tang of sheep's-milk Pecorino Romano cuts right through the rich, earthy goat."
+        },
+        {
+          "label": "Make-Ahead Magic",
+          "text": "Like all great Italian ragùs, the flavor deepens noticeably after sitting overnight in the refrigerator."
+        },
+        {
+          "label": "Storage & Freezing",
+          "text": "Store the ragù separately from pasta; keeps refrigerated for up to 4 days and freezes cleanly for up to 3 months."
+        },
+        {
+          "label": "Beyond Pasta",
+          "text": "Also outstanding spooned over creamy buttered polenta, soft potato gnocchi, or thick slices of garlic-rubbed toasted sourdough."
+        }
+      ],
+      "dietary_adaptations": [
+        {
+          "label": "Gluten-Free Swap",
+          "text": "Serve the ragù over certified gluten-free pasta or creamy polenta, and use gluten-free Worcestershire sauce (or omit it)."
+        },
+        {
+          "label": "Dairy-Free Swap",
+          "text": "Omit the Parmigiano rind and finishing butter/cheese—finish the pasta toss with a generous drizzle of fruity extra-virgin olive oil instead."
+        },
+        {
+          "label": "Alcohol-Free Swap",
+          "text": "Replace the red wine with 1 cup extra beef or chicken stock plus 1 tbsp red wine vinegar or balsamic vinegar to preserve the acidity and depth."
+        },
+        {
+          "label": "Meat Swap",
+          "text": "Works identically with bone-in lamb shoulder, lamb shanks, or beef chuck roast."
+        }
+      ],
+      "tasting_log": [
+        {
+          "label": "2026-12-09",
+          "text": "Recipe drafted and added to the cookbook; awaiting first kitchen test and photo."
         }
       ]
     }

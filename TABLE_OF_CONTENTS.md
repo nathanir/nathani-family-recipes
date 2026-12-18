@@ -1,8 +1,18 @@
 # Nathani Family Recipes — Table of Contents
 
-*Compiled automatically on December 02, 2026 · 12 tried & tested recipe(s)*
+*Compiled automatically on December 18, 2026 · 15 tried & tested recipe(s)*
 
 **Legend:** 🟢 Veg (Vegetarian) · 🔴 NV (Non-Vegetarian) · 🟡 Jain · ✨ Jain-Adaptable
+
+---
+
+## American (1)
+
+### Meals & Courses
+
+#### Soups
+- **[Creamy Cabbage & Potato Chowder](recipes/creamy-cabbage-potato-chowder.md)** — *Hearty one-pot cabbage and Yukon Gold potato chowder in a velvety savory broth with smoky bacon, fresh thyme, and a bright splash of apple cider vinegar*  
+  🔴 NV · `Veg-Adaptable` · `Nut-Free` | 50 min
 
 ---
 
@@ -20,13 +30,15 @@
 
 ---
 
-## Indian (9)
+## Indian (10)
 
 ### Meals & Courses
 
 #### Breakfast & Brunch
 - **[Crispy Pan-Seared Sweet Potato & Paneer Hash](recipes/crispy-pan-seared-sweet-potato-paneer-hash.md)** — *Golden dry-seared sweet potato cubes tossed with crumbled paneer or tofu, curry leaves, and wilted greens*  
   🟢 Veg · `Eggless` · `Gluten-Free` · `Nut-Free` | 18 min
+- **[Sindhi Dal Pakwan](recipes/sindhi-dal-pakwan.md)** — *Tangy, velvety chana dal layered over oven-crisped store-bought pakwans with a vibrant Sindhi chutney and crunch topping bar*  
+  🟢 Veg · `Eggless` · ✨ Jain-Adaptable · `Nut-Free` | 160 min
 
 #### Appetizers & Snacks
 - **[Sweet Potato & Hung Curd Savory Dip](recipes/sweet-potato-hung-curd-dip.md)** — *Ultra-low-glycemic creamy yogurt dip swirled with ribbons of chilled sweet potato, tahini, and smoked paprika*  
@@ -63,5 +75,15 @@
 #### Appetizers & Snacks
 - **[Crispy Honey Chilli Lotus Stem](recipes/crispy-honey-chilli-lotus-stem.md)** — *Paper-thin lotus stem chips fried to a shatteringly crisp snap and tossed in a glossy sweet-spicy garlic-sesame glaze*  
   🟢 Veg · `Eggless` · `Dairy-Free` · `Nut-Free` | 30 min
+
+---
+
+## Italian (1)
+
+### Meals & Courses
+
+#### Mains
+- **[Slow-Cooker Italian Goat Ragù](recipes/slow-cooker-italian-goat-ragu.md)** — *Fall-apart Southern Italian ragù di capra slow-braised in red wine, crushed tomatoes, soffritto, and rosemary for wide pappardelle ribbons*  
+  🔴 NV · `Nut-Free` | 475 min
 
 ---
