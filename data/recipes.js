@@ -3,7 +3,7 @@ window.COOKBOOK_DATA = {
   "cookbook": {
     "title": "Nathani Family Recipes",
     "subtitle": "Tried & Tested Family Cookbook",
-    "compiled_at": "2026-12-18T17:50:47",
+    "compiled_at": "2026-12-18T12:26:09",
     "course_order": [
       "Breakfast & Brunch",
       "Appetizers & Snacks",
