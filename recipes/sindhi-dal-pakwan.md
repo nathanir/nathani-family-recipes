@@ -16,7 +16,7 @@ servings: 4
 servings_unit: servings
 difficulty: Easy
 rating: 5
-tested_dates: [2026-12-18]
+tested_dates: [2026-12-20, 2026-12-18]
 source: Nisha Madhulika (nishamadhulika.com/343-sindhi-dal-pakwan-recipe.html) · Enhanced in Nathani Family Kitchen
 image:
 image_is_reference: false
@@ -51,7 +51,7 @@ Using store-bought pakwans refreshed for 5 minutes in a warm oven keeps morning 
 ### For the Masala & Base Tempering
 - 2 | tbsp | Ghee or neutral oil | 1–2 tbsp
 - 2 | medium | Tomatoes | roughly chopped for grinding
-- 3 | whole | Green chilies | 2–4 to taste, for grinding
+- 2 | whole | Green chilies | 1–2 to taste, for grinding (keeps heat balanced; serve extra sliced chilies on the topping bar)
 - 2 | inch | Fresh ginger | half roughly chopped for grinding, half cut into thin juliennes | jain: Replace with 1/2 tsp dry ginger powder (sonth) in the masala and omit juliennes
 - 1 | pinch | Asafoetida (hing)
 - 0.5 | tsp | Cumin seeds (jeera)
@@ -111,4 +111,5 @@ Using store-bought pakwans refreshed for 5 minutes in a warm oven keeps morning 
 - **Vegan / Dairy-Free Swap:** Use neutral oil instead of ghee for both the base tempering and optional finishing *tadka* (and verify store-bought pakwans were fried in vegetable oil rather than ghee).
 
 ## Tried & Tested Log
+- **2026-12-20:** Made for Sunday 10 AM breakfast with pediatric surgery residents—used **1–2 green chilies** in the dal paste (kept the heat nicely balanced for a group); everyone loved it and asked for the recipe!
 - **2026-12-18:** Adapted from Nisha Madhulika's go-to Sindhi Dal Pakwan recipe with moong-dal body trick, amchur/bhuna jeera/kala namak tang upgrades, oven-refreshed store-bought pakwans, and DIY brunch topping bar for Sunday morning resident breakfast.

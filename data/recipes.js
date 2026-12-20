@@ -3,7 +3,7 @@ window.COOKBOOK_DATA = {
   "cookbook": {
     "title": "Nathani Family Recipes",
     "subtitle": "Tried & Tested Family Cookbook",
-    "compiled_at": "2026-12-20T08:08:26",
+    "compiled_at": "2026-12-20T15:46:08",
     "course_order": [
       "Breakfast & Brunch",
       "Appetizers & Snacks",
@@ -1730,6 +1730,7 @@ window.COOKBOOK_DATA = {
       "difficulty": "Easy",
       "rating": 5,
       "tested_dates": [
+        "2026-12-20",
         "2026-12-18"
       ],
       "source": "Nisha Madhulika (nishamadhulika.com/343-sindhi-dal-pakwan-recipe.html) · Enhanced in Nathani Family Kitchen",
@@ -1840,11 +1841,11 @@ window.COOKBOOK_DATA = {
               "scalable": true
             },
             {
-              "amount": 3.0,
-              "amount_raw": "3",
+              "amount": 2.0,
+              "amount_raw": "2",
               "unit": "whole",
               "item": "Green chilies",
-              "note": "2–4 to taste, for grinding",
+              "note": "1–2 to taste, for grinding (keeps heat balanced; serve extra sliced chilies on the topping bar)",
               "jain_swap": "",
               "scalable": true
             },
@@ -2177,6 +2178,10 @@ window.COOKBOOK_DATA = {
         }
       ],
       "tasting_log": [
+        {
+          "label": "2026-12-20",
+          "text": "Made for Sunday 10 AM breakfast with pediatric surgery residents—used **1–2 green chilies** in the dal paste (kept the heat nicely balanced for a group); everyone loved it and asked for the recipe!"
+        },
         {
           "label": "2026-12-18",
           "text": "Adapted from Nisha Madhulika's go-to Sindhi Dal Pakwan recipe with moong-dal body trick, amchur/bhuna jeera/kala namak tang upgrades, oven-refreshed store-bought pakwans, and DIY brunch topping bar for Sunday morning resident breakfast."
