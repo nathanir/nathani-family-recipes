@@ -24,6 +24,14 @@ image_credit: Reference photo (Wikimedia Commons) — swap with your own photo i
 key_ingredients: [Sweet Potato, Chickpeas, Cucumber, Red Onion, Peanuts, Pumpkin Seeds, Lemon Juice, Roasted Cumin, Chaat Masala, Black Salt, Coriander, Ginger, Pineapple]
 related_prep: [overnight-low-gi-sweet-potato]
 pairings: [Mint-Coriander Chutney, Roasted Khakhra, Masala Chaas (Spiced Buttermilk)]
+nutrition:
+  calories: 170
+  protein_g: 6
+  carbs_g: 30
+  fiber_g: 6
+  fat_g: 3.5
+  sodium_mg: 250
+  note: Per serving (1/2 of recipe; includes optional fresh pineapple cubes and roasted peanuts). Overnight-chilled sweet potato lowers net glycemic impact.
 ---
 
 ## Story

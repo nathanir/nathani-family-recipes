@@ -24,6 +24,14 @@ image_credit: Photo from Rajesh's Kitchen (editorially styled)
 key_ingredients: [Lotus Stem, Honey, Garlic, Red Chilli Sauce, Dark Soy Sauce, Sesame Seeds, Spring Onions]
 related_prep: []
 pairings: [Veg Hakka Noodles, Burnt Garlic Fried Rice, Hot & Sour Soup]
+nutrition:
+  calories: 260
+  protein_g: 2
+  carbs_g: 33
+  fiber_g: 3.5
+  fat_g: 14
+  sodium_mg: 550
+  note: Per serving (deep-fried estimate including absorbed oil). Air-frying with 2 tbsp total oil lowers calories to ~180 kcal and fat to ~6 g per serving.
 ---
 
 ## Story

@@ -121,6 +121,8 @@
                 <option value="title">Title (A–Z)</option>
                 <option value="tested">Recently Tested</option>
                 <option value="time">Fastest First</option>
+                <option value="calories">Lowest Calories</option>
+                <option value="protein">Highest Protein</option>
                 <option value="rating">Highest Rated</option>
               </select>
             </label>
@@ -283,6 +285,15 @@
       <label>Ingredients (one per line — format: <code>amount | unit | ingredient | note</code>)<textarea name="ingredients" rows="5" placeholder="2 | tbsp | Ghee&#10;1 | tsp | Cumin seeds | whole&#10;Salt, to taste"></textarea></label>
       <label>Method Steps (one per line — add <code>{timer: 10m}</code> for timers)<textarea name="method" rows="5" placeholder="Heat ghee and temper cumin seeds until fragrant. {timer: 1m}&#10;Simmer gently until tender. {timer: 20m}"></textarea></label>
       <label>Key Ingredients for Index (comma-separated)<input type="text" name="key_ingredients" placeholder="Cashews, Saffron, Yogurt" /></label>
+      <div class="form-section-label">Estimated Nutrition per Serving (optional)</div>
+      <div class="form-grid-3">
+        <label>Calories (kcal)<input type="number" name="calories" min="0" step="1" placeholder="e.g., 280" /></label>
+        <label>Protein (g)<input type="number" name="protein_g" min="0" step="0.5" placeholder="e.g., 14" /></label>
+        <label>Carbs (g)<input type="number" name="carbs_g" min="0" step="0.5" placeholder="e.g., 24" /></label>
+        <label>Fiber (g)<input type="number" name="fiber_g" min="0" step="0.5" placeholder="e.g., 4" /></label>
+        <label>Fat (g)<input type="number" name="fat_g" min="0" step="0.5" placeholder="e.g., 12" /></label>
+        <label>Sodium (mg)<input type="number" name="sodium_mg" min="0" step="5" placeholder="e.g., 450" /></label>
+      </div>
       <div class="modal-footer modal-footer-wrap">
         <div class="modal-share-group">
           <button type="button" class="btn-outline btn-whatsapp" id="sendRecipeWaBtn" title="Open WhatsApp with this recipe formatted and ready to send">Send via WhatsApp</button>

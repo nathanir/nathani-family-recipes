@@ -24,6 +24,14 @@ image_credit: Reference image
 key_ingredients: [Sweet Potato]
 related_prep: []
 pairings: [Spiced Sweet Potato & Chickpea Chaat, Crispy Pan-Seared Sweet Potato & Paneer Hash, Sweet Potato & Hung Curd Savory Dip, Sweet Potato & Egg Skillet Frittata, Cacao Chia & Sweet Potato Pudding]
+nutrition:
+  calories: 110
+  protein_g: 2
+  carbs_g: 25
+  fiber_g: 4
+  fat_g: 0.2
+  sodium_mg: 55
+  note: Per 1 cup (approx. 125 g) chilled skin-on sweet potato; overnight chilling converts part of the starch into Type 3 resistant starch, lowering effective glycemic impact.
 ---
 
 ## Story

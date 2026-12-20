@@ -365,6 +365,16 @@
     list.sort((a, b) => {
       if (state.sort === "title") return a.title.localeCompare(b.title);
       if (state.sort === "time") return (a.total_time || 999) - (b.total_time || 999);
+      if (state.sort === "calories") {
+        const ca = a.nutrition && a.nutrition.calories != null ? a.nutrition.calories : 99999;
+        const cb = b.nutrition && b.nutrition.calories != null ? b.nutrition.calories : 99999;
+        return ca - cb;
+      }
+      if (state.sort === "protein") {
+        const pa = a.nutrition && a.nutrition.protein_g != null ? a.nutrition.protein_g : -1;
+        const pb = b.nutrition && b.nutrition.protein_g != null ? b.nutrition.protein_g : -1;
+        return pb - pa;
+      }
       if (state.sort === "rating") return (b.rating || 0) - (a.rating || 0);
       if (state.sort === "tested") {
         const da = (a.tested_dates || [])[0] || "";
@@ -519,7 +529,7 @@
                 ${(r.dietary || []).map(renderDietaryBadge).join("")}
               </div>
               <div class="card-footer">
-                <span>⏱ ${formatMinutes(r.total_time)} · ${esc(r.difficulty)}</span>
+                <span>⏱ ${formatMinutes(r.total_time)} · ${esc(r.difficulty)}${r.nutrition && r.nutrition.calories != null ? ` · ~${r.nutrition.calories} kcal` : ""}</span>
                 <span class="stars" title="${r.rating || 5}/5">${"★".repeat(r.rating || 5)}</span>
               </div>
             </div>
@@ -855,6 +865,80 @@
       .join("");
   }
 
+  function renderNutritionHTML(recipe) {
+    const n = recipe.nutrition;
+    if (!n || (n.calories == null && n.protein_g == null && n.carbs_g == null && n.fat_g == null)) {
+      return "";
+    }
+    const fmtVal = (v, unit = "") => (v == null || v === "" ? "—" : `${v}${unit}`);
+    const pCal = (Number(n.protein_g) || 0) * 4;
+    const cGram = n.net_carbs_g != null ? Number(n.net_carbs_g) : (Number(n.carbs_g) || 0);
+    const cCal = Math.max(0, cGram) * 4;
+    const fCal = (Number(n.fat_g) || 0) * 9;
+    const macroSum = pCal + cCal + fCal;
+    const pPct = macroSum > 0 ? Math.round((pCal / macroSum) * 100) : 0;
+    const cPct = macroSum > 0 ? Math.round((cCal / macroSum) * 100) : 0;
+    const fPct = macroSum > 0 ? Math.max(0, 100 - pPct - cPct) : 0;
+
+    return `
+      <div class="panel-card nutrition-panel">
+        <div class="nutrition-header">
+          <div>
+            <h3 class="panel-heading" style="margin-bottom:2px;">Nutrition per Serving</h3>
+            <p class="muted-small">Values remain per individual serving regardless of batch scaling</p>
+          </div>
+          ${n.calories != null ? `<div class="nutrition-kcal-badge"><strong>~${esc(n.calories)}</strong><span>kcal</span></div>` : ""}
+        </div>
+
+        <div class="nutrition-grid">
+          <div class="nut-tile nut-protein">
+            <span class="nut-val">${esc(fmtVal(n.protein_g, "g"))}</span>
+            <span class="nut-lbl">Protein</span>
+          </div>
+          <div class="nut-tile nut-carbs">
+            <span class="nut-val">${esc(fmtVal(n.carbs_g, "g"))}</span>
+            <span class="nut-lbl">Total Carbs</span>
+          </div>
+          <div class="nut-tile">
+            <span class="nut-val">${esc(fmtVal(n.fiber_g, "g"))}</span>
+            <span class="nut-lbl">Fiber</span>
+          </div>
+          <div class="nut-tile">
+            <span class="nut-val">${esc(fmtVal(n.net_carbs_g, "g"))}</span>
+            <span class="nut-lbl">Net Carbs</span>
+          </div>
+          <div class="nut-tile nut-fat">
+            <span class="nut-val">${esc(fmtVal(n.fat_g, "g"))}</span>
+            <span class="nut-lbl">Fat</span>
+          </div>
+          <div class="nut-tile">
+            <span class="nut-val">${esc(fmtVal(n.sodium_mg, " mg"))}</span>
+            <span class="nut-lbl">Sodium</span>
+          </div>
+        </div>
+
+        ${
+          macroSum > 0
+            ? `<div class="macro-bar-wrap" aria-label="Macro calorie split">
+                 <div class="macro-bar">
+                   <span class="macro-seg seg-protein" style="width:${pPct}%" title="Protein ${pPct}%"></span>
+                   <span class="macro-seg seg-carbs" style="width:${cPct}%" title="Net Carbs ${cPct}%"></span>
+                   <span class="macro-seg seg-fat" style="width:${fPct}%" title="Fat ${fPct}%"></span>
+                 </div>
+                 <div class="macro-legend">
+                   <span><i class="dot-protein"></i> Protein ${pPct}%</span>
+                   <span><i class="dot-carbs"></i> Carbs ${cPct}%</span>
+                   <span><i class="dot-fat"></i> Fat ${fPct}%</span>
+                 </div>
+               </div>`
+            : ""
+        }
+
+        ${n.note ? `<p class="nutrition-note">${esc(n.note)}</p>` : ""}
+        <p class="nutrition-disclaimer">Estimated from standard USDA/ingredient profiles; actual values vary by brand and exact portion.</p>
+      </div>`;
+  }
+
   function renderRecipeDetail(recipe) {
     const container = document.getElementById("recipeDetailContainer");
     const allRecipes = getAllRecipes();
@@ -967,6 +1051,11 @@
         ${recipe.rest_time ? `<div class="meta-cell"><span class="meta-label">Rest / Marinate</span><span class="meta-val">${formatMinutes(recipe.rest_time)}</span></div>` : ""}
         <div class="meta-cell"><span class="meta-label">Total Time</span><span class="meta-val">${formatMinutes(recipe.total_time)}</span></div>
         <div class="meta-cell"><span class="meta-label">Yield</span><span class="meta-val" id="yieldDisplay">${scaledServings} ${esc(recipe.servings_unit)}</span></div>
+        ${
+          recipe.nutrition && recipe.nutrition.calories != null
+            ? `<div class="meta-cell"><span class="meta-label">Per Serving</span><span class="meta-val">~${esc(recipe.nutrition.calories)} kcal${recipe.nutrition.protein_g != null ? ` · ${esc(recipe.nutrition.protein_g)}g P` : ""}</span></div>`
+            : ""
+        }
         <div class="meta-cell"><span class="meta-label">Difficulty</span><span class="meta-val">${esc(recipe.difficulty)}</span></div>
         ${recipe.tested_dates && recipe.tested_dates.length ? `<div class="meta-cell"><span class="meta-label">Last Tested</span><span class="meta-val">${esc(recipe.tested_dates[0])}</span></div>` : ""}
       </div>
@@ -1029,6 +1118,8 @@
       </div>
 
       <div class="detail-extras">
+        ${renderNutritionHTML(recipe)}
+
         ${
           recipe.chefs_notes && recipe.chefs_notes.length
             ? `<div class="panel-card">
@@ -1430,6 +1521,27 @@
     const ingLines = String(fd.get("ingredients") || "").split("\n").map((s) => s.trim()).filter(Boolean);
     const stepLines = String(fd.get("method") || "").split("\n").map((s) => s.trim()).filter(Boolean);
 
+    const optNum = (name) => {
+      const raw = String(fd.get(name) || "").trim();
+      if (!raw) return null;
+      const n = Number(raw);
+      return Number.isFinite(n) ? n : null;
+    };
+    const nCal = optNum("calories");
+    const nPro = optNum("protein_g");
+    const nCarb = optNum("carbs_g");
+    const nFib = optNum("fiber_g");
+    const nFat = optNum("fat_g");
+    const nSod = optNum("sodium_mg");
+    const hasNut = [nCal, nPro, nCarb, nFib, nFat, nSod].some((v) => v != null);
+    const nNet = nCarb != null && nFib != null ? Math.round(Math.max(0, nCarb - nFib) * 10) / 10 : null;
+    const nutritionObj = hasNut
+      ? { calories: nCal, protein_g: nPro, carbs_g: nCarb, fiber_g: nFib, net_carbs_g: nNet, fat_g: nFat, sodium_mg: nSod, note: "Per serving (estimate)" }
+      : null;
+    const nutritionYaml = hasNut
+      ? `\nnutrition:${nCal != null ? `\n  calories: ${nCal}` : ""}${nPro != null ? `\n  protein_g: ${nPro}` : ""}${nCarb != null ? `\n  carbs_g: ${nCarb}` : ""}${nFib != null ? `\n  fiber_g: ${nFib}` : ""}${nFat != null ? `\n  fat_g: ${nFat}` : ""}${nSod != null ? `\n  sodium_mg: ${nSod}` : ""}\n  note: Per serving (estimate)`
+      : "";
+
     const md = `---
 id: ${id}
 title: ${title}
@@ -1454,7 +1566,7 @@ image:
 image_is_reference: false
 key_ingredients: [${keyIngs.join(", ")}]
 related_prep: []
-pairings: []
+pairings: []${nutritionYaml}
 ---
 
 ## Story
@@ -1497,6 +1609,7 @@ ${stepLines.map((l, i) => `${i + 1}. ${l}`).join("\n")}
       key_ingredients: keyIngs,
       related_prep: [],
       pairings: [],
+      nutrition: nutritionObj,
       story: String(fd.get("story") || "").trim(),
       ingredients: [
         {

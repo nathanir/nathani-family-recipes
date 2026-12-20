@@ -3,7 +3,7 @@ window.COOKBOOK_DATA = {
   "cookbook": {
     "title": "Nathani Family Recipes",
     "subtitle": "Tried & Tested Family Cookbook",
-    "compiled_at": "2026-12-18T12:26:09",
+    "compiled_at": "2026-12-20T13:33:02",
     "course_order": [
       "Breakfast & Brunch",
       "Appetizers & Snacks",
@@ -82,6 +82,16 @@ window.COOKBOOK_DATA = {
         "Crusty Garlic Bread",
         "Crisp Green Salad"
       ],
+      "nutrition": {
+        "calories": 455,
+        "protein_g": 11,
+        "carbs_g": 41,
+        "fiber_g": 7,
+        "net_carbs_g": 34,
+        "fat_g": 28,
+        "sodium_mg": 680,
+        "note": "Per serving (with heavy cream and bacon; excludes optional cheddar garnish and sourdough bread). Using half-and-half reduces calories by ~100 kcal and fat by ~11 g per serving."
+      },
       "story": "A deeply comforting, velvety one-pot chowder that transforms humble green cabbage and buttery Yukon Gold potatoes into a sweet, rich, spoon-coating soup. Rendering crisp bacon first builds a smoky foundation, simmering the cabbage uncovered keeps it sweet and tender-crisp rather than sulfurous, and a final splash of apple cider vinegar brightens the creamy broth right before serving. Especially hearty served alongside thick slices of toasted sourdough.",
       "ingredients": [
         {
@@ -379,6 +389,380 @@ window.COOKBOOK_DATA = {
       ]
     },
     {
+      "id": "crustless-spinach-mushroom-ricotta-quiche",
+      "file": "recipes/crustless-spinach-mushroom-ricotta-quiche.md",
+      "title": "Crustless Spinach, Mushroom & Ricotta Quiche",
+      "subtitle": "Velvety, strata-style crustless egg quiche anchored by toasted bread cubes, browned mushrooms, wilted spinach, and creamy two-way ricotta",
+      "cuisine": "French",
+      "subcuisine": "Bistro Brunch",
+      "item_type": "meal",
+      "category": "Breakfast & Brunch",
+      "dietary": [
+        "NV",
+        "Nut-Free"
+      ],
+      "tags": [
+        "Tried & Tested",
+        "Breakfast",
+        "Brunch",
+        "Crowd Pleaser",
+        "Make-Ahead",
+        "Baked"
+      ],
+      "spice_level": 0,
+      "prep_time": 20,
+      "cook_time": 40,
+      "rest_time": 15,
+      "total_time": 75,
+      "servings": 8.0,
+      "servings_unit": "slices",
+      "difficulty": "Easy",
+      "rating": 5,
+      "tested_dates": [
+        "2026-12-20"
+      ],
+      "source": "Nathani Family Kitchen",
+      "image": "",
+      "image_is_reference": false,
+      "image_credit": "",
+      "gallery": [],
+      "key_ingredients": [
+        "Eggs",
+        "Baby Spinach",
+        "Cremini Mushrooms",
+        "Ricotta Cheese",
+        "Toasted Bread Cubes",
+        "Parmesan Cheese",
+        "Gruyère or Sharp Cheddar",
+        "Half-and-Half",
+        "Shallots",
+        "Fresh Thyme",
+        "Nutmeg",
+        "Lemon Zest"
+      ],
+      "related_prep": [],
+      "pairings": [
+        "Cut Fresh Fruits",
+        "Crisp Green Salad",
+        "Sindhi Dal Pakwan",
+        "Freshly Brewed Coffee"
+      ],
+      "nutrition": {
+        "calories": 305,
+        "protein_g": 17,
+        "carbs_g": 12,
+        "fiber_g": 1.5,
+        "net_carbs_g": 10.5,
+        "fat_g": 21,
+        "sodium_mg": 555,
+        "note": "Per slice (1/8 of a 9-inch quiche; vegetarian-with-eggs base, excluding optional chicken add-in)."
+      },
+      "story": "A beloved Nathani Family brunch centerpiece built on our go-to crustless quiche formula of **browned mushrooms, toasted bread cubes, and ricotta cheese**, expanded with fresh wilted spinach and bright aromatics. Instead of heavy pastry or flour, golden toasted sourdough cubes act like a light strata—absorbing excess moisture so every slice cuts cleanly while the exposed top cubes stay crisp.\n\nUsing ricotta **two ways**—half whisked directly into the custard and half dotted in creamy spoonfuls across the surface—creates an impossibly tender texture with lightly browned cheesy pockets. Fresh lemon zest, a whisper of nutmeg, and salty grated Parmesan lift the richness so it pairs effortlessly with both Western brunch sides and spiced Indian spreads like Sindhi Dal Pakwan.",
+      "ingredients": [
+        {
+          "group": "For the Toasted Bread Cubes",
+          "items": [
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "cups",
+              "item": "Crusty bread cubes",
+              "note": "sourdough, brioche, or French bread cut into 3/4-inch cubes",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "tbsp",
+              "item": "Olive oil",
+              "note": "or melted butter, for tossing",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.25,
+              "amount_raw": "0.25",
+              "unit": "tsp",
+              "item": "Garlic powder",
+              "note": "optional, plus a pinch of salt",
+              "jain_swap": "",
+              "scalable": true
+            }
+          ]
+        },
+        {
+          "group": "For the Mushrooms, Spinach & Aromatics",
+          "items": [
+            {
+              "amount": 1.5,
+              "amount_raw": "1.5",
+              "unit": "tbsp",
+              "item": "Unsalted butter",
+              "note": "or olive oil",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 200.0,
+              "amount_raw": "200",
+              "unit": "g",
+              "item": "Cremini or button mushrooms",
+              "note": "thinly sliced",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "medium",
+              "item": "Yellow onion",
+              "note": "or 2 shallots, finely diced",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 2.0,
+              "amount_raw": "2",
+              "unit": "cloves",
+              "item": "Garlic",
+              "note": "minced",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "tsp",
+              "item": "Fresh thyme leaves",
+              "note": "or 1/2 tsp dried thyme",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 150.0,
+              "amount_raw": "150",
+              "unit": "g",
+              "item": "Fresh baby spinach",
+              "note": "approx. 5 packed cups",
+              "jain_swap": "",
+              "scalable": true
+            }
+          ]
+        },
+        {
+          "group": "For the Two-Way Ricotta Egg Custard",
+          "items": [
+            {
+              "amount": 6.0,
+              "amount_raw": "6",
+              "unit": "large",
+              "item": "Eggs",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.25,
+              "amount_raw": "1.25",
+              "unit": "cups",
+              "item": "Half-and-half",
+              "note": "or 3/4 cup whole milk + 1/2 cup heavy cream",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "cup",
+              "item": "Whole-milk ricotta cheese",
+              "note": "divided (drain in a fine sieve 20 min first if loose/watery)",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.5,
+              "amount_raw": "0.5",
+              "unit": "cup",
+              "item": "Parmesan cheese",
+              "note": "freshly grated (or Pecorino), acts as the salty anchor cheese",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.75,
+              "amount_raw": "0.75",
+              "unit": "cup",
+              "item": "Gruyère or sharp white cheddar",
+              "note": "freshly shredded",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 1.0,
+              "amount_raw": "1",
+              "unit": "tsp",
+              "item": "Lemon zest",
+              "note": "finely grated, brightens the spinach and ricotta",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.25,
+              "amount_raw": "0.25",
+              "unit": "tsp",
+              "item": "Nutmeg",
+              "note": "freshly grated (a generous pinch)",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.75,
+              "amount_raw": "0.75",
+              "unit": "tsp",
+              "item": "Salt",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            },
+            {
+              "amount": 0.25,
+              "amount_raw": "0.25",
+              "unit": "tsp",
+              "item": "Freshly cracked black pepper",
+              "note": "",
+              "jain_swap": "",
+              "scalable": true
+            }
+          ]
+        }
+      ],
+      "method": [
+        {
+          "phase": "Toast the Bread & Sauté the Filling",
+          "steps": [
+            {
+              "title": "Toast the Bread Cubes",
+              "text": "Preheat the oven to 350°F (175°C) and butter a 9-inch deep pie dish (or 8×8-inch baking dish; double everything for a 9×13-inch crowd pan). Toss the bread cubes with olive oil, garlic powder, and a pinch of salt on a baking sheet and bake until crisp and lightly golden.",
+              "timer_seconds": 480,
+              "timer_label": "8m",
+              "tips": []
+            },
+            {
+              "title": "Brown the Mushrooms Thoroughly",
+              "text": "Melt the butter in a large skillet over medium-high heat. Add the sliced mushrooms in an even layer and cook undisturbed until browned and all mushroom liquid has evaporated.",
+              "timer_seconds": 360,
+              "timer_label": "6m",
+              "tips": [
+                "Driving off all moisture from the mushrooms first concentrates their umami and keeps the quiche from turning watery."
+              ]
+            },
+            {
+              "title": "Soften Aromatics & Wilt Spinach",
+              "text": "Lower heat to medium, add the diced onion or shallots, and sauté until soft and lightly golden. Stir in the minced garlic and thyme for 30 seconds, then pile in the fresh baby spinach and toss until just wilted.",
+              "timer_seconds": 240,
+              "timer_label": "4m",
+              "tips": []
+            },
+            {
+              "title": "Squeeze Spinach Dry",
+              "text": "Transfer the spinach-mushroom mixture to a colander or clean kitchen towel and press out every bit of excess liquid. Let cool slightly for 2–3 minutes.",
+              "timer_seconds": 0,
+              "timer_label": "",
+              "tips": []
+            }
+          ]
+        },
+        {
+          "phase": "Whisk the Custard, Assemble & Bake",
+          "steps": [
+            {
+              "title": "Whisk the Two-Way Ricotta Custard",
+              "text": "In a large bowl, whisk together the eggs, half-and-half, **half (1/2 cup)** of the ricotta, Parmesan, lemon zest, nutmeg, salt, and black pepper until completely smooth.",
+              "timer_seconds": 0,
+              "timer_label": "",
+              "tips": []
+            },
+            {
+              "title": "Layer & Dot with Ricotta",
+              "text": "Scatter the toasted bread cubes, squeezed spinach-mushroom mixture, and most of the shredded Gruyère or sharp cheddar evenly into the buttered dish. Pour the egg custard slowly over the top, gently pressing down a few cubes so they soak while leaving a few exposed on the surface to stay crisp. Scatter the remaining cheese over top and drop the **remaining 1/2 cup ricotta** in small spoonfuls across the surface.",
+              "timer_seconds": 0,
+              "timer_label": "",
+              "tips": []
+            },
+            {
+              "title": "Bake Until Puffed & Set",
+              "text": "Bake at 350°F (175°C) until puffed, golden around the edges, and the center has just a slight jiggle when nudged (45–50 minutes if doubled in a 9×13-inch pan).",
+              "timer_seconds": 2280,
+              "timer_label": "38m",
+              "tips": []
+            },
+            {
+              "title": "Rest Before Slicing",
+              "text": "Remove from the oven and let rest so the custard finishes setting cleanly before slicing into wedges or squares.",
+              "timer_seconds": 900,
+              "timer_label": "15m",
+              "tips": []
+            }
+          ]
+        }
+      ],
+      "chefs_notes": [
+        {
+          "label": "",
+          "text": "**Two Make-Ahead Styles for Morning Hosting:**"
+        },
+        {
+          "label": "",
+          "text": "*Soufflé-Soft Strata Texture:* Assemble the entire unbaked dish the night before, cover, and refrigerate overnight so the toasted bread cubes absorb the custard completely. Bake in the morning (add 5–10 minutes since it starts cold)."
+        },
+        {
+          "label": "",
+          "text": "*Crisp-Topped Bread Cubes:* Toast the bread cubes and cook/squeeze the spinach-mushroom filling the night before; whisk the custard and combine right before baking."
+        },
+        {
+          "label": "Dealing with Hard, Dried-Out Parmesan",
+          "text": "If your chunk of Parmesan has dried rock-hard, cut/crack it into 1-inch pieces while cold from the fridge and pulse in short bursts in a food processor or dry mixie/blender jar—it turns into fluffy, finely grated cheese in seconds. (Save any tough rinds in the freezer for simmering soups and stews.)"
+        },
+        {
+          "label": "Flavor Variation — Mediterranean",
+          "text": "Swap the Gruyère/cheddar for crumbled feta, fold in chopped oil-packed sun-dried tomatoes (drained well), and use fresh dill or oregano instead of thyme."
+        },
+        {
+          "label": "Flavor Variation — Sun-Dried Tomato & Pesto Swirl",
+          "text": "Fold chopped sun-dried tomatoes into the spinach-mushroom mix and dollop 2–3 tbsp basil pesto alongside the ricotta spoonfuls on top before baking."
+        },
+        {
+          "label": "Flavor Variation — Spiced Indian-Fusion",
+          "text": "Sauté finely chopped green chili, minced ginger, and a pinch of roasted cumin with the onions; use sharp cheddar and finish with fresh cilantro."
+        },
+        {
+          "label": "Half-and-Half Pan for Mixed Veg/Non-Veg Crowds",
+          "text": "Because the bread cubes hold fillings neatly in place, fold diced roast/rotisserie chicken or browned chicken sausage into **one half** of a 9×13-inch pan while keeping the other half strictly meat-free. Mark the chicken side with whole thyme sprigs or a dusting of paprika on top."
+        },
+        {
+          "label": "Storage & Reheating",
+          "text": "Keeps refrigerated for up to 4 days. Reheat slices in a 325°F (160°C) oven or air fryer for 5–8 minutes to re-crisp the top."
+        }
+      ],
+      "dietary_adaptations": [
+        {
+          "label": "Meat-Free (Eggetarian)",
+          "text": "Contains eggs and dairy, with no meat—ideal alongside pure vegetarian eggless dishes (like Sindhi Dal Pakwan and veg sandwiches) when hosting mixed dietary groups."
+        },
+        {
+          "label": "Gluten-Free Adaptation",
+          "text": "Swap the toasted bread cubes for gluten-free crusty bread cubes, or omit the bread entirely and whisk 2 tbsp cornstarch or gluten-free flour into the egg custard."
+        }
+      ],
+      "tasting_log": [
+        {
+          "label": "2026-12-20",
+          "text": "Sunday 10 AM breakfast for pediatric surgery residents—evolved our go-to mushroom, toasted bread cube, and ricotta quiche with fresh baby spinach, two-way ricotta, lemon zest, nutmeg, and freshly grated Parmesan."
+        }
+      ]
+    },
+    {
       "id": "cacao-chia-sweet-potato-pudding",
       "file": "recipes/cacao-chia-sweet-potato-pudding.md",
       "title": "Cacao, Chia & Sweet Potato Pudding",
@@ -433,6 +817,16 @@ window.COOKBOOK_DATA = {
         "Roasted Cacao Nibs",
         "Mint Leaves"
       ],
+      "nutrition": {
+        "calories": 165,
+        "protein_g": 5.5,
+        "carbs_g": 16,
+        "fiber_g": 8,
+        "net_carbs_g": 8,
+        "fat_g": 10,
+        "sodium_mg": 110,
+        "note": "Per serving (made with unsweetened almond milk and almond butter); zero added refined sugar."
+      },
       "story": "A naturally sweet, no-bake, blood-sugar-friendly chocolate dessert that relies entirely on chilled sweet potato for gentle sweetness—zero refined sugar required. Chia seeds add viscous soluble fiber, raw cacao contributes polyphenols, nut butter provides satiating fats, and Ceylon cinnamon supports insulin sensitivity.",
       "ingredients": [
         {
@@ -635,6 +1029,16 @@ window.COOKBOOK_DATA = {
         "Sliced Avocado",
         "Black Coffee"
       ],
+      "nutrition": {
+        "calories": 185,
+        "protein_g": 11,
+        "carbs_g": 12.5,
+        "fiber_g": 2,
+        "net_carbs_g": 10.5,
+        "fat_g": 9.5,
+        "sodium_mg": 485,
+        "note": "Per serving (made with 3 whole eggs and olive oil). Using 2 whole eggs + 2 egg whites trims ~20 kcal and ~2.5 g fat per serving."
+      },
       "story": "Pairing overnight-chilled sweet potato rounds with whole eggs virtually eliminates the postprandial blood-glucose spike. Briefly searing the cold slices flat on the bottom of the skillet builds a lightly golden crust before the whisked eggs, crisp bell peppers, and spring onions set around them into a hearty one-pan breakfast.",
       "ingredients": [
         {
@@ -847,6 +1251,16 @@ window.COOKBOOK_DATA = {
         "Mint-Coriander Chutney",
         "Masala Chai"
       ],
+      "nutrition": {
+        "calories": 255,
+        "protein_g": 10.5,
+        "carbs_g": 15,
+        "fiber_g": 2.5,
+        "net_carbs_g": 12.5,
+        "fat_g": 17.5,
+        "sodium_mg": 390,
+        "note": "Per serving (made with full-fat paneer). Swapping in 100 g firm tofu reduces calories to ~160 kcal and fat to ~10 g per serving."
+      },
       "story": "Dry-heat pan-searing creates a crisp, caramelized exterior on overnight-chilled sweet potato cubes without breaking down their resistant starch matrix the way wet re-boiling does. Paired with South Indian-style mustard-curry leaf tempering, crumbled paneer or firm tofu, and iron-rich spinach or methi leaves, this comes together in under 15 minutes for a deeply satisfying, low-glycemic breakfast or light dinner.",
       "ingredients": [
         {
@@ -1087,6 +1501,16 @@ window.COOKBOOK_DATA = {
         "Plain Greek Yogurt",
         "Fresh Lime Wedges"
       ],
+      "nutrition": {
+        "calories": 255,
+        "protein_g": 10.5,
+        "carbs_g": 15,
+        "fiber_g": 2.5,
+        "net_carbs_g": 12.5,
+        "fat_g": 17.5,
+        "sodium_mg": 390,
+        "note": "Per serving (made with full-fat paneer). Swapping in 100 g firm tofu reduces calories to ~160 kcal and fat to ~10 g per serving."
+      },
       "story": "Dry-heat pan-searing creates a caramelized, crisp exterior on overnight-chilled sweet potatoes without breaking down the resistant starch matrix the way wet re-boiling does. Combined with South Indian mustard-curry leaf tempering, crumbled paneer or firm tofu, and iron-rich spinach or methi, this makes a fast, satisfying, blood-sugar-steady meal.",
       "ingredients": [
         {
@@ -1332,6 +1756,16 @@ window.COOKBOOK_DATA = {
         "Masala Chai",
         "Cut Fresh Fruits"
       ],
+      "nutrition": {
+        "calories": 565,
+        "protein_g": 18,
+        "carbs_g": 69,
+        "fiber_g": 10.5,
+        "net_carbs_g": 58.5,
+        "fat_g": 24,
+        "sodium_mg": 835,
+        "note": "Per serving (spiced chana dal + 2 store-bought pakwans; excludes optional finishing ghee tadka, chutneys, and nylon sev). Dal alone is ~275 kcal and 12.5 g protein per serving."
+      },
       "story": "Built on Nisha Madhulika's clean, dependable homestyle Sindhi Dal Pakwan base—and upgraded with a few targeted Sindhi breakfast-shop touches while skipping the hassle of deep-frying at home. A spoonful of yellow moong dal (or lightly mashing a portion of the chana dal) gives the broth a velvety, clinging body around intact chana dal grains, while amchur, roasted cumin, and a pinch of black salt bring the signature *chatpata* tang.\n\nUsing store-bought pakwans refreshed for 5 minutes in a warm oven keeps morning prep stress-free, and setting out a build-your-own topping bar of chutneys, crisp ice-water-soaked red onions, nylon sev, and pomegranate turns this into an effortless showstopper for Sunday brunch hosting.",
       "ingredients": [
         {
@@ -1811,6 +2245,16 @@ window.COOKBOOK_DATA = {
         "Flaky Malabar Parotta",
         "Steamed Ghee Rice"
       ],
+      "nutrition": {
+        "calories": 185,
+        "protein_g": 3.5,
+        "carbs_g": 16,
+        "fiber_g": 4,
+        "net_carbs_g": 12,
+        "fat_g": 12.5,
+        "sodium_mg": 600,
+        "note": "Per serving of vegetable kurma (excludes appam, parotta, or rice)."
+      },
       "story": "For appam, you want a fragrant South Indian (Kerala or Tamil Nadu style) Vegetable Kurma rather than the heavy, tomato-and-cream Mughlai version. Appams carry a delicate, slightly sweet fermented rice aroma and crisp, lacy edges—they call for a silky coconut-based gravy that is light enough to soak right into the spongy center without weighing it down.\n\nThe secret to an authentic appam kurma lies in the freshly ground coconut-fennel paste. Unlike a minimalist white Kerala stew (*Ishtu*), kurma layers warm whole spices, cashews, green chilies, and optional poppy seeds (*khus khus*) into a pale golden-green gravy that deepens in fragrance as it rests.",
       "ingredients": [
         {
@@ -2183,6 +2627,16 @@ window.COOKBOOK_DATA = {
         "Roasted Khakhra",
         "Masala Chaas (Spiced Buttermilk)"
       ],
+      "nutrition": {
+        "calories": 170,
+        "protein_g": 6,
+        "carbs_g": 30,
+        "fiber_g": 6,
+        "net_carbs_g": 24,
+        "fat_g": 3.5,
+        "sodium_mg": 250,
+        "note": "Per serving (1/2 of recipe; includes optional fresh pineapple cubes and roasted peanuts). Overnight-chilled sweet potato lowers net glycemic impact."
+      },
       "story": "This bright, street-food-inspired chaat turns overnight-chilled boiled sweet potatoes into a deeply satisfying, blood-sugar-friendly salad bowl. Eating chilled sweet potatoes preserves their Type 3 resistant starch, while tender chickpeas add soluble fiber and plant protein, fresh lemon juice sharpens the flavor (and further blunts the glycemic response), and roasted peanuts or pumpkin seeds deliver an irresistible crunch.\n\nRajesh's signature upgrades—fine **julienned fresh ginger** for crisp, peppery zing and/or juicy **fresh pineapple cubes** for a sweet-tart tropical pop—elevate this everyday healthy bowl into something you'll crave all week.",
       "ingredients": [
         {
@@ -2441,6 +2895,16 @@ window.COOKBOOK_DATA = {
         "Bell Pepper Strips",
         "Roasted Khakhra"
       ],
+      "nutrition": {
+        "calories": 155,
+        "protein_g": 10.5,
+        "carbs_g": 12,
+        "fiber_g": 2,
+        "net_carbs_g": 10,
+        "fat_g": 7.5,
+        "sodium_mg": 330,
+        "note": "Per serving of dip (made with thick Greek yogurt/hung curd and tahini; excludes khakhra or vegetable dippers)."
+      },
       "story": "Fermented dairy provides high-quality protein and lactic acid, creating an ultra-low-glycemic spread or bowl base when folded with overnight-chilled sweet potato. Swirling rather than puréeing keeps tender ribbons of sweet potato running through the tangy, garlicky hung curd.",
       "ingredients": [
         {
@@ -2644,6 +3108,16 @@ window.COOKBOOK_DATA = {
         "Roasted Khakhra",
         "Seed Crackers"
       ],
+      "nutrition": {
+        "calories": 155,
+        "protein_g": 10.5,
+        "carbs_g": 12,
+        "fiber_g": 2,
+        "net_carbs_g": 10,
+        "fat_g": 7.5,
+        "sodium_mg": 330,
+        "note": "Per serving of dip (made with thick Greek yogurt/hung curd and tahini; excludes khakhra or vegetable dippers)."
+      },
       "story": "Fermented dairy provides high-quality protein and natural lactic acid, pairing with overnight-chilled mashed sweet potato to create an ultra-low-glycemic savory spread or bowl base. Folding the sweet potato in gently leaves silky ribbons throughout the tangy, garlicky hung curd.",
       "ingredients": [
         {
@@ -2841,6 +3315,16 @@ window.COOKBOOK_DATA = {
         "Sweet Potato & Egg Skillet Frittata",
         "Cacao Chia & Sweet Potato Pudding"
       ],
+      "nutrition": {
+        "calories": 110,
+        "protein_g": 2,
+        "carbs_g": 25,
+        "fiber_g": 4,
+        "net_carbs_g": 21,
+        "fat_g": 0.2,
+        "sodium_mg": 55,
+        "note": "Per 1 cup (approx. 125 g) chilled skin-on sweet potato; overnight chilling converts part of the starch into Type 3 resistant starch, lowering effective glycemic impact."
+      },
       "story": "Boiling and refrigerating sweet potatoes overnight triggers **retrogradation**—a chemical process where gelatinized starches realign into **resistant starch (Type 3)**. Unlike regular starch, resistant starch bypasses digestion in the small intestine, significantly lowering the glycemic index (GI) and blunting post-meal blood glucose spikes.\n\nKeep a batch of these chilled, skin-on boiled sweet potatoes ready in the refrigerator to assemble low-glycemic chaats, pan-seared hashes, savory hung-curd dips, egg frittatas, and no-bake puddings all week.",
       "ingredients": [
         {
@@ -3006,6 +3490,16 @@ window.COOKBOOK_DATA = {
         "Cacao",
         "Chia & Sweet Potato Pudding"
       ],
+      "nutrition": {
+        "calories": 115,
+        "protein_g": 2,
+        "carbs_g": 26,
+        "fiber_g": 4,
+        "net_carbs_g": 22,
+        "fat_g": 0.2,
+        "sodium_mg": 55,
+        "note": "Per 1 cup (approx. 130 g) chilled skin-on sweet potato; overnight chilling builds Type 3 resistant starch, lowering effective glycemic impact."
+      },
       "story": "Boiling and refrigerating sweet potatoes overnight triggers **retrogradation**—a chemical process where gelatinized starches realign into **resistant starch (Type 3)**. Unlike regular starch, resistant starch bypasses digestion in the small intestine, significantly lowering the glycemic index (GI) and blunting post-meal blood glucose spikes.\n\nKeep a batch of these chilled, skin-on boiled sweet potatoes in the fridge so you can assemble low-glycemic chaats, crispy hashes, dips, frittatas, or no-bake puddings in minutes all week.",
       "ingredients": [
         {
@@ -3156,6 +3650,16 @@ window.COOKBOOK_DATA = {
         "Pan-Seared Paneer Hash",
         "Hung Curd Savory Dip"
       ],
+      "nutrition": {
+        "calories": 115,
+        "protein_g": 2,
+        "carbs_g": 26,
+        "fiber_g": 4,
+        "net_carbs_g": 22,
+        "fat_g": 0.2,
+        "sodium_mg": 75,
+        "note": "Per 1 cup prepped (approx. 130 g) chilled skin-on sweet potato; overnight chilling builds Type 3 resistant starch, lowering effective glycemic impact."
+      },
       "story": "Boiling and refrigerating sweet potatoes overnight triggers **retrogradation**—a natural realignment where gelatinized starches transform into **Type 3 resistant starch**. Resistant starch bypasses rapid digestion in the small intestine, significantly lowering the glycemic index and blunting post-meal blood glucose spikes.\n\nKeeping a batch of these chilled, skin-on sweet potatoes in the fridge unlocks 10-minute weeknight chaats, crisp skillet hashes, savory yogurt dips, and high-protein breakfast bowls all week long.",
       "ingredients": [
         {
@@ -3307,6 +3811,16 @@ window.COOKBOOK_DATA = {
         "Burnt Garlic Fried Rice",
         "Hot & Sour Soup"
       ],
+      "nutrition": {
+        "calories": 260,
+        "protein_g": 2,
+        "carbs_g": 33,
+        "fiber_g": 3.5,
+        "net_carbs_g": 29.5,
+        "fat_g": 14,
+        "sodium_mg": 550,
+        "note": "Per serving (deep-fried estimate including absorbed oil). Air-frying with 2 tbsp total oil lowers calories to ~180 kcal and fat to ~6 g per serving."
+      },
       "story": "A classic Indo-Chinese restaurant showstopper made with paper-thin slices of lotus stem (*kamal kakdi* / *nadru*) coated lightly in cornflour and rice flour, fried until crisp like chips, and tossed rapidly in a sticky, glossy glaze balancing floral honey, fiery red chilli, toasted garlic, and tangy soy-vinegar.\n\nThe secret to restaurant-level crunch that holds up in the sauce is **threefold**: slicing the lotus stem uniformly thin, drying the slices completely after washing out the mud pockets, and tossing them into the thickened glaze **off the flame** right before serving.",
       "ingredients": [
         {
@@ -3655,6 +4169,16 @@ window.COOKBOOK_DATA = {
         "Crusty Sourdough Bread",
         "Arugula Lemon Salad"
       ],
+      "nutrition": {
+        "calories": 670,
+        "protein_g": 46,
+        "carbs_g": 72,
+        "fiber_g": 6.5,
+        "net_carbs_g": 65.5,
+        "fat_g": 19,
+        "sodium_mg": 890,
+        "note": "Per serving including pappardelle pasta, butter, and Pecorino Romano. Ragù sauce alone (without pasta or cheese) is ~310 kcal, 32 g protein, and 11 g fat per serving."
+      },
       "story": "Deeply rooted in Southern Italian home cooking across Calabria, Sicily, and Sardinia, *ragù di capra* turns lean, earthy goat meat into a velvety, deeply savory pasta sauce. Because goat is rich in connective tissue and low in marbling, the slow cooker is the ideal vehicle—hours of gentle, moist heat melt the collagen right off the bone into a glossy sauce without drying out the meat.\n\nSearing the meat first, building a sweet caramelized *soffritto*, deglazing with dry Italian red wine, and tossing the finished ragù with al dente pappardelle and starchy pasta water (*mantecatura*) delivers true trattoria depth with minimal hands-on time.",
       "ingredients": [
         {

@@ -24,6 +24,14 @@ image_credit:
 key_ingredients: [Sweet Potato, Chia Seeds, Cacao Powder, Almond Butter, Ceylon Cinnamon, Almond Milk]
 related_prep: [boiled-chilled-sweet-potato-prep]
 pairings: [Fresh Berries, Roasted Cacao Nibs, Mint Leaves]
+nutrition:
+  calories: 165
+  protein_g: 5.5
+  carbs_g: 16
+  fiber_g: 8
+  fat_g: 10
+  sodium_mg: 110
+  note: Per serving (made with unsweetened almond milk and almond butter); zero added refined sugar.
 ---
 
 ## Story

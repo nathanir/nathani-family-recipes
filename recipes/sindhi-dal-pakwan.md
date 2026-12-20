@@ -24,6 +24,14 @@ image_credit:
 key_ingredients: [Chana Dal, Yellow Moong Dal, Store-Bought Pakwan, Tomatoes, Ginger, Green Chilies, Amchur, Roasted Cumin, Tamarind Chutney, Green Chutney]
 related_prep: []
 pairings: [Sweet Tamarind-Date Chutney, Spicy Mint-Coriander Chutney, Masala Chai, Cut Fresh Fruits]
+nutrition:
+  calories: 565
+  protein_g: 18
+  carbs_g: 69
+  fiber_g: 10.5
+  fat_g: 24
+  sodium_mg: 835
+  note: Per serving (spiced chana dal + 2 store-bought pakwans; excludes optional finishing ghee tadka, chutneys, and nylon sev). Dal alone is ~275 kcal and 12.5 g protein per serving.
 ---
 
 ## Story

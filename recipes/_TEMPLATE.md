@@ -31,6 +31,15 @@ key_ingredients: [Main Ingredient 1, Main Ingredient 2, Key Spice]
 # Optional: slugs of Prep recipes in this cookbook used here
 related_prep: []
 pairings: [Steamed Basmati Rice, Warm Naan]
+# Estimated nutrition per serving (net_carbs_g is computed automatically from carbs_g - fiber_g)
+nutrition:
+  calories: 320
+  protein_g: 12
+  carbs_g: 35
+  fiber_g: 5
+  fat_g: 14
+  sodium_mg: 520
+  note: Per serving (estimate)
 ---
 
 ## Story

@@ -24,6 +24,14 @@ image_credit:
 key_ingredients: [Green Cabbage, Yukon Gold Potatoes, Bacon, Heavy Cream, Carrots, Celery, Thyme, Apple Cider Vinegar]
 related_prep: []
 pairings: [Toasted Sourdough Bread, Crusty Garlic Bread, Crisp Green Salad]
+nutrition:
+  calories: 455
+  protein_g: 11
+  carbs_g: 41
+  fiber_g: 7
+  fat_g: 28
+  sodium_mg: 680
+  note: Per serving (with heavy cream and bacon; excludes optional cheddar garnish and sourdough bread). Using half-and-half reduces calories by ~100 kcal and fat by ~11 g per serving.
 ---
 
 ## Story

@@ -24,6 +24,14 @@ image_credit: Reference image
 key_ingredients: [Sweet Potato, Paneer, Spinach, Mustard Seeds, Curry Leaves, Lime]
 related_prep: [boiled-chilled-sweet-potato-prep]
 pairings: [Plain Curd, Mint-Coriander Chutney, Masala Chai]
+nutrition:
+  calories: 255
+  protein_g: 10.5
+  carbs_g: 15
+  fiber_g: 2.5
+  fat_g: 17.5
+  sodium_mg: 390
+  note: Per serving (made with full-fat paneer). Swapping in 100 g firm tofu reduces calories to ~160 kcal and fat to ~10 g per serving.
 ---
 
 ## Story

@@ -105,14 +105,22 @@ def parse_frontmatter(text: str) -> tuple[dict[str, Any], str]:
         return {}, text
     fm_block, body = match.group(1), match.group(2)
     meta: dict[str, Any] = {}
-    current_list_key: str | None = None
+    current_parent_key: str | None = None
 
     for line in fm_block.splitlines():
         if not line.strip() or line.strip().startswith("#"):
             continue
         list_item = re.match(r"^\s*-\s+(.*)$", line)
-        if list_item and current_list_key is not None:
-            meta[current_list_key].append(parse_scalar(list_item.group(1)))
+        if list_item and current_parent_key is not None:
+            if not isinstance(meta.get(current_parent_key), list):
+                meta[current_parent_key] = []
+            meta[current_parent_key].append(parse_scalar(list_item.group(1)))
+            continue
+        nested_kv = re.match(r"^\s+([A-Za-z0-9_-]+)\s*:\s*(.*)$", line)
+        if nested_kv and current_parent_key is not None:
+            if not isinstance(meta.get(current_parent_key), dict):
+                meta[current_parent_key] = {}
+            meta[current_parent_key][nested_kv.group(1).strip()] = parse_scalar(nested_kv.group(2))
             continue
         kv = re.match(r"^([A-Za-z0-9_-]+)\s*:\s*(.*)$", line)
         if kv:
@@ -120,13 +128,13 @@ def parse_frontmatter(text: str) -> tuple[dict[str, Any], str]:
             raw_val = kv.group(2).strip()
             if raw_val == "":
                 meta[key] = []
-                current_list_key = key
+                current_parent_key = key
             elif raw_val.startswith("[") and raw_val.endswith("]"):
                 meta[key] = parse_inline_list(raw_val)
-                current_list_key = None
+                current_parent_key = None
             else:
                 meta[key] = parse_scalar(raw_val)
-                current_list_key = None
+                current_parent_key = None
 
     return meta, body
 
@@ -350,6 +358,30 @@ def load_recipe(path: Path) -> dict[str, Any]:
     if isinstance(gallery, str):
         gallery = [gallery]
 
+    raw_nut = meta.get("nutrition")
+    nutrition = None
+    if isinstance(raw_nut, dict) and any(v not in (None, "") for v in raw_nut.values()):
+        cal = raw_nut.get("calories")
+        pro = raw_nut.get("protein_g")
+        carbs = raw_nut.get("carbs_g")
+        fiber = raw_nut.get("fiber_g")
+        fat = raw_nut.get("fat_g")
+        sodium = raw_nut.get("sodium_mg")
+        net_carbs = raw_nut.get("net_carbs_g")
+        if net_carbs is None and isinstance(carbs, (int, float)) and isinstance(fiber, (int, float)):
+            nc = round(max(0.0, float(carbs) - float(fiber)), 1)
+            net_carbs = int(nc) if nc.is_integer() else nc
+        nutrition = {
+            "calories": cal,
+            "protein_g": pro,
+            "carbs_g": carbs,
+            "fiber_g": fiber,
+            "net_carbs_g": net_carbs,
+            "fat_g": fat,
+            "sodium_mg": sodium,
+            "note": raw_nut.get("note") or "",
+        }
+
     return {
         "id": recipe_id,
         "file": f"recipes/{path.name}",
@@ -379,6 +411,7 @@ def load_recipe(path: Path) -> dict[str, Any]:
         "key_ingredients": key_ingredients,
         "related_prep": related_prep,
         "pairings": pairings,
+        "nutrition": nutrition,
         "story": sections.get("story") or sections.get("_intro") or "",
         "ingredients": parse_ingredients(sections.get("ingredients", "")),
         "method": parse_method(sections.get("method", "") or sections.get("instructions", "")),
@@ -458,8 +491,10 @@ def generate_toc_markdown(recipes: list[dict[str, Any]]) -> str:
                 for r in sorted(by_cat[cat], key=lambda x: x["title"].lower()):
                     badges = dietary_badge_md(r["dietary"])
                     time_str = f"{r['total_time']} min" if r["total_time"] else ""
+                    nut = r.get("nutrition") or {}
+                    cal_str = f"~{nut['calories']} kcal" if nut.get("calories") is not None else ""
                     sub = f" — *{r['subtitle']}*" if r["subtitle"] else ""
-                    meta_bits = " | ".join(bit for bit in [badges, time_str] if bit)
+                    meta_bits = " | ".join(bit for bit in [badges, time_str, cal_str] if bit)
                     lines.append(f"- **[{r['title']}]({r['file']})**{sub}  \n  {meta_bits}")
                 lines.append("")
 
@@ -474,7 +509,9 @@ def generate_toc_markdown(recipes: list[dict[str, Any]]) -> str:
                 for r in sorted(by_cat[cat], key=lambda x: x["title"].lower()):
                     badges = dietary_badge_md(r["dietary"])
                     time_str = f"{r['total_time']} min" if r["total_time"] else ""
-                    meta_bits = " | ".join(bit for bit in [badges, time_str] if bit)
+                    nut = r.get("nutrition") or {}
+                    cal_str = f"~{nut['calories']} kcal" if nut.get("calories") is not None else ""
+                    meta_bits = " | ".join(bit for bit in [badges, time_str, cal_str] if bit)
                     lines.append(f"- **[{r['title']}]({r['file']})**  \n  {meta_bits}")
                 lines.append("")
 

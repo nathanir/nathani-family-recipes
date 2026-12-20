@@ -1646,7 +1646,150 @@ body {
 }
 
 .form-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.form-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .form-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.form-section-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--terracotta);
+  margin-top: 4px;
+}
+
+/* ---------- Nutrition Panel ---------- */
+.nutrition-panel {
+  border-top: 3px solid var(--sage);
+}
+
+.nutrition-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.nutrition-kcal-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  background: var(--terracotta-soft);
+  border: 1px solid color-mix(in srgb, var(--terracotta) 28%, transparent);
+  color: var(--terracotta-dark);
+  line-height: 1.1;
+  min-width: 78px;
+  flex-shrink: 0;
+}
+
+.nutrition-kcal-badge strong {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.nutrition-kcal-badge span {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.nutrition-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.nut-tile {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 9px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2px;
+}
+
+.nut-tile.nut-protein { border-bottom: 2px solid var(--sage); }
+.nut-tile.nut-carbs { border-bottom: 2px solid var(--saffron); }
+.nut-tile.nut-fat { border-bottom: 2px solid var(--terracotta); }
+
+.nut-val {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.nut-lbl {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+}
+
+.macro-bar-wrap {
+  margin-bottom: 12px;
+}
+
+.macro-bar {
+  display: flex;
+  height: 8px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--bg-accent);
+  gap: 2px;
+}
+
+.macro-seg { display: block; height: 100%; }
+.seg-protein, .dot-protein { background: var(--sage); }
+.seg-carbs, .dot-carbs { background: var(--saffron); }
+.seg-fat, .dot-fat { background: var(--terracotta); }
+
+.macro-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+  font-size: 0.76rem;
+  color: var(--ink-soft);
+}
+
+.macro-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.macro-legend i {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.nutrition-note {
+  margin: 0 0 6px;
+  font-size: 0.84rem;
+  color: var(--ink-soft);
+  line-height: 1.45;
+}
+
+.nutrition-disclaimer {
+  margin: 0;
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+  font-style: italic;
+}
 
 /* ---------- Toast & Footer ---------- */
 .toast {
@@ -1691,7 +1834,8 @@ body {
   .masthead-inner { flex-wrap: wrap; }
   .primary-nav { order: 3; width: 100%; justify-content: center; }
   .btn-label { display: none; }
-  .form-grid-2, .form-grid-4 { grid-template-columns: 1fr; }
+  .form-grid-2, .form-grid-3, .form-grid-4 { grid-template-columns: 1fr; }
+  .nutrition-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 /* ---------- Heirloom Print / PDF Stylesheet ---------- */
@@ -1707,5 +1851,6 @@ body {
   .detail-hero { grid-template-columns: 1fr 1.2fr; break-inside: avoid; }
   .recipe-spread { grid-template-columns: 35% 65%; gap: 20px; }
   .ingredients-panel { position: static; }
-  .step-card, .toc-chapter, .index-group { break-inside: avoid; }
+  .step-card, .toc-chapter, .index-group, .nutrition-panel { break-inside: avoid; }
+  .nut-tile { background: #fafafa !important; border-color: #ddd !important; }
 }

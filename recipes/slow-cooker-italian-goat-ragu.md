@@ -24,6 +24,14 @@ image_credit:
 key_ingredients: [Goat Meat, Crushed Tomatoes, Red Wine, Rosemary, Thyme, Pecorino Romano, Pappardelle]
 related_prep: []
 pairings: [Pappardelle Pasta, Creamy Polenta, Crusty Sourdough Bread, Arugula Lemon Salad]
+nutrition:
+  calories: 670
+  protein_g: 46
+  carbs_g: 72
+  fiber_g: 6.5
+  fat_g: 19
+  sodium_mg: 890
+  note: Per serving including pappardelle pasta, butter, and Pecorino Romano. Ragù sauce alone (without pasta or cheese) is ~310 kcal, 32 g protein, and 11 g fat per serving.
 ---
 
 ## Story

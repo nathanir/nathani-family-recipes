@@ -24,6 +24,14 @@ image_credit: Reference photo (Wikimedia Commons) — swap with your own photo i
 key_ingredients: [Fresh Coconut, Cashews, Fennel Seeds, Coconut Oil, Curry Leaves, Green Chilies, Carrots, Potatoes, Green Beans, Green Peas, Ginger-Garlic Paste]
 related_prep: []
 pairings: [Lacy Palappam (Appam), Idiyappam (String Hoppers), Flaky Malabar Parotta, Steamed Ghee Rice]
+nutrition:
+  calories: 185
+  protein_g: 3.5
+  carbs_g: 16
+  fiber_g: 4
+  fat_g: 12.5
+  sodium_mg: 600
+  note: Per serving of vegetable kurma (excludes appam, parotta, or rice).
 ---
 
 ## Story

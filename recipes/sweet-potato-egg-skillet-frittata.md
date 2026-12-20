@@ -24,6 +24,14 @@ image_credit:
 key_ingredients: [Sweet Potato, Eggs, Bell Peppers, Spring Onions, Olive Oil]
 related_prep: [boiled-chilled-sweet-potato-prep]
 pairings: [Fresh Green Salad, Sliced Avocado, Black Coffee]
+nutrition:
+  calories: 185
+  protein_g: 11
+  carbs_g: 12.5
+  fiber_g: 2
+  fat_g: 9.5
+  sodium_mg: 485
+  note: Per serving (made with 3 whole eggs and olive oil). Using 2 whole eggs + 2 egg whites trims ~20 kcal and ~2.5 g fat per serving.
 ---
 
 ## Story

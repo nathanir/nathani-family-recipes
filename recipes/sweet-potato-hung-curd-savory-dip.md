@@ -24,6 +24,14 @@ image_credit:
 key_ingredients: [Sweet Potato, Hung Curd, Greek Yogurt, Tahini, Garlic, Smoked Paprika, Sesame Seeds]
 related_prep: [boiled-chilled-sweet-potato-prep]
 pairings: [Cucumber Spears, Bell Pepper Strips, Roasted Khakhra, Seed Crackers]
+nutrition:
+  calories: 155
+  protein_g: 10.5
+  carbs_g: 12
+  fiber_g: 2
+  fat_g: 7.5
+  sodium_mg: 330
+  note: Per serving of dip (made with thick Greek yogurt/hung curd and tahini; excludes khakhra or vegetable dippers).
 ---
 
 ## Story
